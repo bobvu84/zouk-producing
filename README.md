@@ -8,6 +8,12 @@ Học cách các DJ Brazilian Zouk (DJ Auler, DJ Raffro, DJ Kakah, iNFinitY Z) l
 2. **Dịch số liệu thành ngôn ngữ Suno** — mỗi bài có một file prompt: *Style of Music*, *Exclude Styles*, *Lyrics/Structure* (meta tags) và settings gợi ý.
 3. **So sánh phong cách** — [analysis-results/00-style-dna.md](analysis-results/00-style-dna.md) đặt 4 DJ cạnh nhau để thấy điểm khác biệt có thể đo được.
 4. **Blend thành style Bob Vu** — [analysis-results/bob-vu-style/](analysis-results/bob-vu-style/) chứa các công thức kết hợp, kèm bảng log để lặp lại: generate → nghe → ghi lại → chỉnh.
+5. **Remix nhạc Việt** (hướng dài hạn: dân ca, cổ truyền, quan họ, V-pop 8x) — [docs/vietnamese-remix-guide.md](docs/vietnamese-remix-guide.md): nhịp nào hợp zouk, bảng quy đổi tempo, half-time, xử lý nhịp tự do, cách làm trên Rekordbox / VirtualDJ / DAW.
+
+## Kiến thức cốt lõi về Zouk (rút từ phân tích)
+- Nhịp **4/4**, tempo **76–90 BPM**, groove 16th chia **3-3-2**.
+- Nhịp gốc dễ chuyển: 4/4 > 2/4 > 6/8, 12/8 > 3/4. Nhịp tự do (quan họ, hò, ru) dùng làm sample a cappella hoặc warp vào lưới.
+- Tempo gốc 150–180 → **half-time** (giữ nguyên giọng hát, chỉ viết lại trống để cảm giác ở ~80). 60–75 → tăng nhẹ. 100–140 là vùng khó.
 
 > Mục tiêu của các prompt từng bài là **học kỹ thuật** (cấu trúc, âm sắc, groove), không phải sao chép bài. Suno chặn tên nghệ sĩ và lời có bản quyền, nên prompt chỉ mô tả âm thanh; phần lời bạn tự viết.
 
