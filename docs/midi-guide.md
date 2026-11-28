@@ -26,8 +26,13 @@ MIDI chỉ là **nốt**. Độ "mạnh" đến từ **tiếng nhạc cụ + mix
 
 ### Làm cho nó "đập" hơn trong GarageBand
 1. **Dùng file `heavy`**: bass ngân dài, kick đánh mạnh hơn.
-2. **Track Bass**: mở Library (phím `Y`), gõ **"808"** hoặc **"Sub"** vào ô tìm kiếm, chọn một tiếng sub bass synth.
-3. **Track Drums**: chọn một **Electronic Drum Kit** có kick 808 (gõ "808" vào ô tìm kiếm).
+2. **Track Bass**:
+   - Bấm vào **tên track** Bass ở cột trái để chọn track (ví dụ "Metro Bass").
+   - Mở **Library** (phím `Y`, hoặc icon tủ sách góc trên bên trái).
+   - Gõ **"808"** hoặc **"Sub"** vào ô tìm kiếm ở đầu Library. Nếu không ra kết quả, vào **Synthesizer → Bass** và thử các tiếng có chữ Sub / Deep / 808. Tên preset khác nhau tùy phiên bản GarageBand.
+   - Bấm một preset rồi Play để nghe thử ngay. Đổi nhạc cụ không làm thay đổi nốt.
+   - ⚠ **Kiểm tra quãng tám (octave)**: nếu tên vùng (region) hiện "**Bass (+12 semitones)**" thì GarageBand đang chơi cao lên 1 quãng tám, nên mất sub. Chọn vùng, mở **Region inspector** (phím `B`) và đặt **Transpose** về **0**. Nếu vẫn mỏng thì đặt **-12**.
+3. **Track Drums**: GarageBand mặc định chọn bộ trống acoustic "SoCal". Đổi sang một **Electronic Drum Kit** có kick 808: gõ "808" vào ô tìm kiếm, ví dụ "Boutique 808" nếu phiên bản của bạn có. Track Trong Com Perc vẫn để bộ acoustic hoặc percussion có conga.
 4. **Giảm tiếng chói**: kéo nhỏ volume track shaker/trống cơm. Auler gần như không có dải cao (presence chỉ 1–2%).
 5. **Master**: mở Master Track (menu Track → Show Master Track, tên menu có thể khác theo phiên bản), chọn một preset master có nén/limiter, kéo cho to lên. Không để đèn đỏ (clip).
 6. **Kiểm tra bằng số liệu**:
