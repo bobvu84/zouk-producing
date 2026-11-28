@@ -76,6 +76,7 @@ MIDI chỉ là **nốt**. Độ "mạnh" đến từ **tiếng nhạc cụ + mix
 ## Tạo file mới
 ```bash
 python3 tools/make_midi.py --mood bright --bpm 74 --out midi/ten-bai.mid
+python3 tools/make_midi.py --mood bright --style heavy --out midi/ten-bai-heavy.mid   # sub 808 + kick mạnh (chất Auler)
 python3 tools/make_midi.py --mood dark --bpm 72 --transpose 2 --out midi/ten-bai-D.mid   # lên 2 cung: C→D / Am→Bm
 ```
 - Tempo: 72–76 là vùng an toàn. 77–82 thì script cảnh báo "peak". Trên 82 thì script từ chối.
