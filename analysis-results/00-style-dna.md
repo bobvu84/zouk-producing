@@ -55,7 +55,7 @@ Raw data: [features/](features/). Đây là **số đo**, không phải "nghe" �
 - Genre tag: "Zouk, Neozouk", "Alternative Rock".
 
 ## Mẫu số chung (Zouk DNA cho mọi prompt)
-- Tempo: **76–84 BPM** là vùng chính (half-time feel, dancer-friendly).
+- Tempo đo được ở tập tham khảo: 76–84 BPM. **Nhưng theo quan sát thực tế của Bob Vu trên sàn nhảy, vùng an toàn là 72–76 BPM**, chỉ thỉnh thoảng lên 78–82. Mọi prompt Bob Vu mới dùng vùng 72–76.
 - Groove: kick + rim/snare kiểu **3-3-2 syncopation**, hi-hat/shaker 16th nhẹ.
 - Minor key chiếm 9/14 bài.
 - Form: Intro (8–16 bar, thường ít bass) → Build → Drop → Breakdown (rút bass) → Drop 2 → Outro (8 bar).

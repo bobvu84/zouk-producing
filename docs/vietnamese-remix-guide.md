@@ -4,7 +4,7 @@ Mục tiêu của DJ Bob Vu: remix **bolero, V-pop ballad thế hệ 8x, dân ca
 Âm sắc chữ ký (ngũ cung + đàn tranh / sáo trúc / đàn bầu): xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md).
 
 ## 1. Zouk cần gì
-- **Nhịp 4/4**, tempo **76–90 BPM**. Cả 14 bài tham khảo đều khớp lưới 4/4; 9/14 bài đặt trên vùng 76–84 BPM.
+- **Nhịp 4/4**, tempo **72–76 BPM là vùng an toàn** (quan sát thực tế của Bob Vu: DJ hay chơi nhất ở đây; chỉ thỉnh thoảng đẩy lên 78–82). Cả 14 bài tham khảo đều khớp lưới 4/4 (tập tham khảo đo được 76–84 BPM).
 - Groove chia 16th theo **3-3-2** ("tum… chi-tum… chi"): lắc lư, không thẳng như nhạc dance.
 - Giai điệu dài, có cảm xúc, hook dễ nhận ra trong 5 giây đầu.
 
@@ -53,16 +53,18 @@ Công cụ tách stem miễn phí: **Ultimate Vocal Remover (UVR)** hoặc **dem
 
 Tự kiểm tra bằng cách vừa nghe vừa đếm "1-2-3-4" hoặc "1-2-3". Đừng suy ra từ thể loại.
 
-## 4. Bảng quy đổi tempo → 76–90 BPM
+## 4. Bảng quy đổi tempo → 72–76 BPM
 
 | Tempo gốc | Cách làm | Ví dụ | Chất lượng âm thanh |
 |---|---|---|---|
-| **150–180** | **Half-time** (mục 5) | 160 → cảm giác 80 | Tốt nhất: audio không bị kéo giãn |
-| **76–95** | Dùng luôn | 84 → 84 | Tốt |
-| **60–75** (ballad, bolero) | Tăng nhẹ 5–20% (bật key lock) | 68 → 78 | Tốt, giọng vẫn tự nhiên |
-| **100–140** | Vùng khó: kéo chậm 20–35%, hoặc half-time rồi tăng tốc | 120 → 90 (-25%), hoặc 120 → 60 → 78 (+30%) | Có méo, giọng nghe "lười" hoặc "nhanh" |
+| **144–152** | **Half-time** (mục 5) | 150 → cảm giác 75 | Tốt nhất: audio không bị kéo giãn |
+| **153–170** | Half-time rồi giảm nhẹ | 160 → 80 → 75 (-6%) | Tốt |
+| **72–76** | Dùng luôn | 74 → 74 | Tốt |
+| **60–71** (ballad, bolero chậm) | Tăng nhẹ (bật key lock) | 66 → 74 (+12%) | Tốt, giọng vẫn tự nhiên |
+| **77–90** | Giảm nhẹ (bật key lock) | 84 → 75 (-11%) | Tốt đến khá |
+| **91–140** | Vùng khó: kéo chậm nhiều, hoặc half-time rồi tăng tốc | 120 → 60 → 74 (+23%) | Có méo. Nếu làm lại bằng Suno hoặc thu lại vocal thì không bị vấn đề này |
 
-Thay đổi tempo trên ~15–20% là bắt đầu nghe rõ méo, kể cả khi đã bật key lock.
+Thay đổi tempo trên ~15–20% là bắt đầu nghe rõ méo, kể cả khi đã bật key lock. **Khi Suno hát lại từ đầu thì không cần quy đổi**: chỉ cần ghi 72–76 BPM trong prompt.
 
 ## 5. Half-time là gì — và ai "viết lại trống"
 
@@ -71,20 +73,20 @@ Thay đổi tempo trên ~15–20% là bắt đầu nghe rõ méo, kể cả khi 
 **Trống không tự viết lại.** Phải có người (hoặc công cụ) thay trống:
 1. **Trong DAW (bạn làm):**
    - Tách stem, bỏ stem trống gốc, giữ vocal và melody.
-   - Đặt project ở 80 BPM. Bài 160 khớp sẵn, vì 2 ô cũ = 1 ô mới.
-   - Lập trình hoặc kéo một loop trống zouk 80 BPM vào. Groove zouk đó chính là "phần trống viết lại".
+   - Đặt project ở 75 BPM. Bài 150 khớp sẵn, vì 2 ô cũ = 1 ô mới.
+   - Lập trình hoặc kéo một loop trống zouk 75 BPM vào. Groove zouk đó chính là "phần trống viết lại".
 2. **Khi DJ live:**
    - Deck A chạy bài gốc, tắt stem Drums.
-   - Deck B chạy loop trống zouk 80 BPM, sync với deck A.
+   - Deck B chạy loop trống zouk 75 BPM, sync với deck A.
    - Bạn đang "thay trống" theo thời gian thực.
 3. **Với Suno:** upload audio rồi dùng Cover với prompt zouk. Suno tạo lại toàn bộ bài, kể cả trống, nhưng không giữ được nguyên bản gốc.
 
 ```
-Bài gốc 160 BPM (trống 4/4 thường):
+Bài gốc 150 BPM (trống 4/4 thường):
 ô nhịp:  |1 . 2 . 3 . 4 .|1 . 2 . 3 . 4 .|
 kick:    |K   K   K   K  |K   K   K   K  |   ← trống gốc: BỎ ĐI (tắt stem)
 
-Trống zouk mới ở 80 BPM — 2 ô của 160 = 1 ô của 80:
+Trống zouk mới ở 75 BPM — 2 ô của 150 = 1 ô của 75:
 ô nhịp:  |1 . . . 2 . . . 3 . . . 4 . . .|
 groove:  |zouk 3-3-2 pattern trải dài cả 2 ô cũ |   ← trống MỚI do bạn đặt vào
 giọng hát: KHÔNG ĐỔI — vẫn đúng tốc độ gốc
@@ -95,7 +97,7 @@ giọng hát: KHÔNG ĐỔI — vẫn đúng tốc độ gốc
 ## 6. Nhạc cổ truyền và quan họ — nhịp tự do
 - Quan họ, hò, ru, ca trù thường không bám nhịp đều và có nhiều luyến láy. Có hai cách:
   1. **Dùng làm "sample"**: đặt câu hát a cappella ở intro và breakdown, nơi không có trống, rồi để groove zouk vào sau. Cách này dễ nhất và giữ hồn bài.
-  2. **Warp vào lưới** trong DAW (Ableton Warp, Logic Flex Time): căn từng câu theo 80 BPM. Tốn công, nhưng có cả bài trên nhịp.
+  2. **Warp vào lưới** trong DAW (Ableton Warp, Logic Flex Time): căn từng câu theo 74 BPM. Tốn công, nhưng có cả bài trên nhịp.
 - Hòa âm và nhạc cụ: xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md).
 
 ## 7. Bản quyền — vì sao DJ vẫn up cover lên SoundCloud?
@@ -120,33 +122,33 @@ Với lời có bản quyền, Suno sẽ chặn. Bạn có hai lựa chọn: vi�
 ### Bolero / nhạc vàng
 Gốc thường 4/4, 60–75 BPM, minor, giọng buồn, guitar và organ. Hợp với **hướng Auler**: tối, sub nặng.
 ```
-dark bolero zouk, 78 BPM, A minor, vietnamese bolero reimagined, melancholic expressive vietnamese vocal with vibrato, nylon guitar fills, deep warm sub bass, minimal syncopated zouk groove, soft rimshot, retro organ pad, breakdown where the bass drops out, emotional and nostalgic, loud warm mix, brazilian zouk dance
+dark bolero zouk, 72 BPM, A minor, vietnamese bolero reimagined, melancholic expressive vietnamese vocal with vibrato, nylon guitar fills, deep warm sub bass, minimal syncopated zouk groove, soft rimshot, retro organ pad, breakdown where the bass drops out, emotional and nostalgic, loud warm mix, brazilian zouk dance
 ```
 Structure: `[Intro: nylon guitar motif, no bass] [Verse] [Drop: sub bass and groove] [Chorus] [Breakdown: guitar and vocal only] [Drop] [Chorus] [Outro: guitar] [End]`
 
 ### V-pop ballad 8x (90s–2000s)
 Gốc thường 4/4, 65–95 BPM, hook mạnh, piano, strings, electric piano. Hợp với **hướng Raffro**: sáng, hoài niệm, intro dài cho DJ.
 ```
-nostalgic vietnamese ballad zouk, 80 BPM, {key}, 2000s vietnamese pop ballad reimagined, emotional vietnamese vocal, retro electric piano and soft strings, warm bass, syncopated zouk groove, crisp shakers, long intro without bass for dj mixing, bright open dynamic mix, brazilian zouk
+nostalgic vietnamese ballad zouk, 75 BPM, {key}, 2000s vietnamese pop ballad reimagined, emotional vietnamese vocal, retro electric piano and soft strings, warm bass, syncopated zouk groove, crisp shakers, long intro without bass for dj mixing, bright open dynamic mix, brazilian zouk
 ```
 Structure: `[Intro: piano hook, no bass] [Verse 1] [Pre-Chorus] [Chorus: groove full] [Verse 2] [Chorus] [Bridge: lighter] [Chorus: final] [Outro] [End]`
 
 ### Dân ca Bắc Bộ / quan họ
 Gốc thường nhịp tự do hoặc 2/4, ngũ cung, giọng nữ luyến láy. Hướng **cinematic** kiểu InfinityZ hoặc Auler "Time".
 ```
-vietnamese folk zouk, 78 BPM, pentatonic minor, traditional northern vietnamese quan ho folk singing, a cappella folk vocal intro with ornamented melisma, dan tranh zither arpeggios, bamboo flute, vietnamese monochord with expressive pitch bends in the breakdown, deep warm sub bass, sparse syncopated zouk groove, cinematic and nostalgic, spacious mix, brazilian zouk dance
+vietnamese folk zouk, 73 BPM, pentatonic minor, traditional northern vietnamese quan ho folk singing, a cappella folk vocal intro with ornamented melisma, dan tranh zither arpeggios, bamboo flute, vietnamese monochord with expressive pitch bends in the breakdown, deep warm sub bass, sparse syncopated zouk groove, cinematic and nostalgic, spacious mix, brazilian zouk dance
 ```
 Structure: `[Intro: a cappella female folk vocal, free rhythm] [Verse: zither enters, groove fades in] [Drop: sub bass, flute melody] [Breakdown: monochord solo, no drums] [Build] [Drop: full groove, vocal returns] [Outro: a cappella echo] [End]`
 
 ### Dân ca Nam Bộ / hò, lý
 Gốc nhịp tự do hoặc 2/4, ngũ cung với các nốt nhấn nhá kiểu Nam Bộ, mộc mạc, ấm. Hướng **ấm, tròn** kiểu Auler "This Dance".
 ```
-southern vietnamese folk zouk, 80 BPM, pentatonic, rustic warm southern vietnamese folk vocal, bamboo flute call and response, dan tranh tremolo, round warm bass, mellow muffled mix, hypnotic syncopated zouk groove, steady rimshot, intimate and earthy, brazilian zouk
+southern vietnamese folk zouk, 74 BPM, pentatonic, rustic warm southern vietnamese folk vocal, bamboo flute call and response, dan tranh tremolo, round warm bass, mellow muffled mix, hypnotic syncopated zouk groove, steady rimshot, intimate and earthy, brazilian zouk
 ```
 
 ### Nhạc cổ truyền instrumental (DJ tool / interlude)
 ```
-instrumental vietnamese traditional zouk, 80 BPM, pentatonic minor, dan bau monochord lead with expressive pitch bends, dan tranh zither ostinato, bamboo flute, traditional wooden clapper percussion layered over syncopated zouk groove, deep sub bass, hypnotic loop, steady energy, dj tool
+instrumental vietnamese traditional zouk, 74 BPM, pentatonic minor, dan bau monochord lead with expressive pitch bends, dan tranh zither ostinato, bamboo flute, traditional wooden clapper percussion layered over syncopated zouk groove, deep sub bass, hypnotic loop, steady energy, dj tool
 ```
 
 Suno có thể chưa hiểu tên nhạc cụ Việt. Nên ghi cả tên và mô tả, ví dụ `dan bau monochord with expressive pitch bends`, `dan tranh zither`, `bamboo flute`. Nghe kết quả rồi chỉnh.

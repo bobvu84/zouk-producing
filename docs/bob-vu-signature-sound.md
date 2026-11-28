@@ -43,14 +43,14 @@ Mẹo:
 - Sub drone nặng, minor pentatonic, mix tối.
 - Đàn bầu chủ đạo ở breakdown, sáo trúc chỉ điểm xuyết.
 ```
-dark vietnamese zouk, 78 BPM, A minor pentatonic, deep sub bass drone, minimal syncopated zouk groove, dan bau monochord with expressive pitch bends as lead in a bass-less breakdown, sparse bamboo flute, open fifth pads, no western leading tones, warm dark loud mix, cinematic and melancholic, brazilian zouk dance
+dark vietnamese zouk, 72 BPM, A minor pentatonic, deep sub bass drone, minimal syncopated zouk groove, dan bau monochord with expressive pitch bends as lead in a bass-less breakdown, sparse bamboo flute, open fifth pads, no western leading tones, warm dark loud mix, cinematic and melancholic, brazilian zouk dance
 ```
 
 **Bob Vu Bright** (Raffro × dân ca) — cho dân ca vui, V-pop 8x:
 - Major pentatonic, mix sáng, intro dài cho DJ.
 - Sáo trúc mở bài, đàn tranh rải hợp âm trong chorus.
 ```
-bright vietnamese zouk, 82 BPM, C major pentatonic, bamboo flute hook intro without bass, dan tranh zither arpeggios and tremolo build, warm bass, crisp shakers and wooden clapper, syncopated zouk groove, sus and add9 chords only, airy open mix, joyful and nostalgic, brazilian zouk
+bright vietnamese zouk, 75 BPM, C major pentatonic, bamboo flute hook intro without bass, dan tranh zither arpeggios and tremolo build, warm bass, crisp shakers and wooden clapper, syncopated zouk groove, sus and add9 chords only, airy open mix, joyful and nostalgic, brazilian zouk
 ```
 
 ## 5. Cấu trúc mẫu một bản Bob Vu

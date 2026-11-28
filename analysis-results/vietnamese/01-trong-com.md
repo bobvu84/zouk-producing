@@ -14,7 +14,7 @@
 
 ## Quyết định phối
 - **Mood: Bob Vu Bright** (Raffro × dân ca), vì bài vui, tình tứ. Có thêm phương án Dark ở cuối.
-- **Tempo 84 BPM**. Vì Suno hát lại từ đầu nên không có chuyện kéo giãn audio: chọn tempo nào cũng được. 84 BPM giữ được cái nhanh nhẹn của bài mà vẫn là zouk.
+- **Tempo 75 BPM** (vùng an toàn 72–76). Vì Suno hát lại từ đầu nên không có chuyện kéo giãn audio. Bài gốc vui và nhanh, ở 75 BPM sẽ thành bản zouk mượt, tình tứ hơn. Nếu muốn bản "peak" cho cuối buổi thì thử 78.
 - **Trống cơm thật làm percussion chữ ký**: tên bài chính là nhạc cụ. Đặt tiếng trống cơm (trống gỗ hai mặt, tiếng "bộp" ấm) làm lớp percussion trên groove zouk, và dùng trống cơm solo ở intro.
 - **Đối đáp nam/nữ** (liền anh, liền chị) theo tinh thần quan họ: giọng nữ hát chính, giọng nam đáp lại.
 - Breakdown: **đàn bầu** luyến lại giai điệu câu "em nhớ thương ai". Build: **đàn tranh** vê tremolo. Intro và outro: **sáo trúc**.
@@ -24,7 +24,7 @@
 
 **Style of Music**
 ```
-bright vietnamese folk zouk, 84 BPM, major pentatonic, traditional northern vietnamese quan ho folk song, playful flirtatious female folk vocal with ornamented melisma, male call and response, vietnamese two-headed barrel drum percussion layered over syncopated brazilian zouk groove, bamboo flute hook, dan tranh zither tremolo build, dan bau monochord pitch bends in the breakdown, warm bass drone, sus and add9 chords only, airy joyful mix, brazilian zouk dance
+bright vietnamese folk zouk, 75 BPM, major pentatonic, traditional northern vietnamese quan ho folk song, playful flirtatious female folk vocal with ornamented melisma, male call and response, vietnamese two-headed barrel drum percussion layered over syncopated brazilian zouk groove, bamboo flute hook, dan tranh zither tremolo build, dan bau monochord pitch bends in the breakdown, warm bass drone, sus and add9 chords only, airy joyful mix, brazilian zouk dance
 ```
 
 **Exclude Styles**
@@ -75,9 +75,12 @@ Tang tình, tang tình... tìm người thương
 
 ## Phương án Dark (thử thêm)
 ```
-dark cinematic vietnamese folk zouk, 78 BPM, minor pentatonic, haunting slow rendition of a northern vietnamese quan ho folk song, breathy female folk vocal with ornamented melisma, deep sub bass drone, minimal syncopated zouk groove, distant barrel drum, dan bau monochord lead in a long bass-less breakdown, open fifth pads, melancholic and sensual, spacious dark mix, brazilian zouk dance
+dark cinematic vietnamese folk zouk, 72 BPM, minor pentatonic, haunting slow rendition of a northern vietnamese quan ho folk song, breathy female folk vocal with ornamented melisma, deep sub bass drone, minimal syncopated zouk groove, distant barrel drum, dan bau monochord lead in a long bass-less breakdown, open fifth pads, melancholic and sensual, spacious dark mix, brazilian zouk dance
 ```
 Biến bài vui thành nỗi nhớ da diết, nhấn vào câu "em nhớ thương ai, đôi con mắt lim dim".
+
+## File MIDI nền cho GarageBand
+`midi/trong-com-bright-75bpm.mid` và `midi/trong-com-dark-72bpm.mid` (tạo bằng `tools/make_midi.py`). Hướng dẫn: [docs/midi-guide.md](../../docs/midi-guide.md).
 
 ## Log thử nghiệm
 | Ngày | Phương án | Suno version | Link | Giữ lại | Bỏ đi | Chỉnh lần sau |

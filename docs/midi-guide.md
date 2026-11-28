@@ -1,0 +1,57 @@
+# File MIDI nền zouk — dùng với GarageBand (v1, 2026-11-28)
+
+File MIDI không phải âm thanh. Nó là **bản nhạc điện tử**: nốt nào, lúc nào, mạnh hay nhẹ. Kéo vào DAW thì DAW sẽ chơi bằng nhạc cụ ảo bạn chọn. Vì vậy bạn có thể đổi tiếng trống, sửa từng nốt, đổi tempo hay tông thoải mái mà không mất chất lượng.
+
+## File có sẵn
+| File | Mood | Tempo | Dài |
+|---|---|---|---|
+| `midi/trong-com-bright-75bpm.mid` | Bright: Cadd9 → Am7 → Dsus4 → Gsus2 | 75 | 4:16 |
+| `midi/trong-com-dark-72bpm.mid` | Dark: Am7 → Am7 → Gsus2 → Asus4 | 72 | 4:27 |
+
+Tất cả hợp âm nằm trong ngũ cung **C – D – E – G – A** (xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md)).
+
+## 4 track trong file
+| Track | Nội dung | Trong GarageBand chọn nhạc cụ |
+|---|---|---|
+| **Zouk Drums** | Kick "boom … boom" (phách 1 và 3, thêm 1 nốt đệm nhẹ cuối ô), rim chia **3-3-2**, shaker 16th | Một **Drum Kit** bất kỳ |
+| **Trong Com Perc** | Conga thay tạm cho **trống cơm** | Một bộ percussion có conga. Sau này thay bằng sample trống cơm thật |
+| **Bass** | Nốt gốc hợp âm theo nhịp kick | Bass (Fingerstyle, Deep Bass, hoặc synth bass để có sub kiểu Auler) |
+| **Pentatonic Pad** | Hợp âm sus / add9 / m7, mỗi ô một hợp âm | Pad ấm (Warm Pad, Strings…) |
+
+## Cấu trúc (80 ô nhịp, có marker trong file)
+| Ô | Đoạn | Có gì | Gợi ý thêm |
+|---|---|---|---|
+| 1–4 | Intro | Chỉ trống cơm | Câu a cappella "Tình bằng có cái trống cơm" |
+| 5–8 | Intro | Trống cơm + pad quãng 5 trống, chưa bass | Sáo trúc vào |
+| 9–24 | Verse | Full groove | Vocal verse 1 |
+| 25–28 | Build | Không kick; hai ô cuối clap dồn | Đàn tranh vê tremolo |
+| 29–44 | Drop | Full groove | Hook "tang tình" |
+| 45–52 | Breakdown | Chỉ pad, **không trống, không bass** | **Đàn bầu solo**: khoảnh khắc chữ ký |
+| 53–56 | Build | Rim, shaker, clap dồn | |
+| 57–72 | Drop | Full | Vocal nam nữ đối đáp |
+| 73–80 | Outro | Trống cơm, shaker, pad quãng 5 trống | Để DJ mix ra |
+
+## Các bước trong GarageBand (Mac)
+1. Mở GarageBand, tạo **Empty Project**. Chọn tạm một track Software Instrument.
+2. Ở thanh trên cùng, **đặt tempo đúng file (75 hoặc 72)** trước khi kéo file vào. Nếu GarageBand không tự đọc tempo từ file MIDI thì ít nhất nhịp vẫn khớp.
+3. **Kéo file `.mid` từ Finder thả vào vùng track.** GarageBand tạo các track tương ứng. Tên menu và hành vi có thể khác nhau tùy phiên bản.
+4. Chọn từng track, mở **Library** (phím `Y`) và đổi nhạc cụ theo bảng trên. Track trống mà nghe ra tiếng piano là vì chưa chọn Drum Kit.
+5. Bấm Play. Chỉnh tiếng trống, âm lượng từng track cho vừa tai.
+6. Khi có vocal (từ Suno hoặc tự thu), kéo file audio vào một track mới.
+   - Nếu vocal **khác tông C/Am**, chọn các vùng MIDI rồi chỉnh **Transpose**.
+   - Hoặc tạo lại file MIDI đúng tông bằng lệnh `--transpose` (mục dưới).
+
+## Tạo file mới
+```bash
+python3 tools/make_midi.py --mood bright --bpm 74 --out midi/ten-bai.mid
+python3 tools/make_midi.py --mood dark --bpm 72 --transpose 2 --out midi/ten-bai-D.mid   # lên 2 cung: C→D / Am→Bm
+```
+- Tempo: 72–76 là vùng an toàn. 77–82 thì script cảnh báo "peak". Trên 82 thì script từ chối.
+- `--transpose`: số nửa cung (âm là xuống tông).
+
+## Lưu ý
+- Pattern trống là **điểm xuất phát**, không phải chép từ bài tham khảo nào. Nghe và chỉnh theo tai.
+  - Thử dời nốt kick hoặc rim một ô 16th.
+  - Thử bỏ kick đệm cuối ô.
+  - So với bài của Auler hay Kakah trên Rekordbox.
+- Groove ổn thì lưu thành pattern riêng của Bob Vu và báo mình để cập nhật script.

@@ -24,11 +24,14 @@ Help DJ Bob Vu create Brazilian Zouk tracks with Suno AI by learning from refere
 
 ## Long-term direction: Vietnamese remixes
 The user's goal is to remix Vietnamese folk (dân ca), traditional music, quan họ Bắc Ninh and famous 8x-generation V-pop into zouk as the Bob Vu signature. The knowledge base is `docs/vietnamese-remix-guide.md`; extend it rather than restating it. Key rules:
-- Zouk = 4/4 at 76–90 BPM with a 3-3-2 16th groove. Ease of conversion: 4/4 > 2/4 > 6/8, 12/8 > 3/4; free-rhythm genres (quan họ, hò, ru, ca trù) → a cappella samples in the intro/breakdown, or warp them to the grid.
+- Zouk = 4/4 at **72–76 BPM** (the user's dance-floor safe zone; 78–82 only as an occasional peak variant, never above 82) with a 3-3-2 16th groove. Ease of conversion: 4/4 > 2/4 > 6/8, 12/8 > 3/4; free-rhythm genres (quan họ, hò, ru, ca trù) → a cappella samples in the intro/breakdown, or warp them to the grid.
 - Tempo: 150–180 → half-time (drums rewritten, vocals untouched); 60–75 → speed up 5–20% with key lock; 100–140 is the hard zone (artifacts beyond ~15–20% stretch).
 - DJ software ÷2 grid only relabels the BPM; it does not convert audio. Real conversion = stems + zouk beat (live) or a DAW production.
 - Harmonise around the song's pentatonic scale; signature instruments: đàn tranh, sáo trúc, đàn bầu. The user explicitly loves this idea, so it is the core of the Bob Vu identity: `docs/bob-vu-signature-sound.md` (chord palette per pentatonic, instrument roles, Dark/Bright moods).
 - Explain production terms plainly (DAW, stems, warp, half-time): the user is a DJ, not yet a producer. Recommend GarageBand → Logic Pro / Ableton.
+
+## MIDI backing tracks
+`tools/make_midi.py` (pure Python, no deps) writes multi-track zouk skeletons to `midi/`: drums, trống cơm stand-in congas, bass, pentatonic pad, and section markers. It enforces the tempo rule (refuses > 82). When the user settles on a groove they like, update the pattern constants instead of making a new script. Guide: `docs/midi-guide.md`.
 
 ## Vietnamese song files
 - Prompts for Vietnamese source songs go in `analysis-results/vietnamese/NN-<slug>.md` (first one: `01-trong-com.md`).

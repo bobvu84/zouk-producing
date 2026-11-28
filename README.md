@@ -12,9 +12,10 @@ Học cách các DJ Brazilian Zouk (DJ Auler, DJ Raffro, DJ Kakah, iNFinitY Z) l
 6. **Âm sắc chữ ký Bob Vu** — [docs/bob-vu-signature-sound.md](docs/bob-vu-signature-sound.md): hòa âm theo ngũ cung (hợp âm sus/add9/m7, bass drone), vai trò đàn bầu / sáo trúc / đàn tranh trong bản zouk, mood "Dark" và "Bright".
 7. **Bài Việt đầu tiên: Trống Cơm (quan họ)** — [analysis-results/vietnamese/01-trong-com.md](analysis-results/vietnamese/01-trong-com.md).
 8. **Phát hành và kiếm tiền** — [docs/publishing-and-monetization.md](docs/publishing-and-monetization.md): hai lớp bản quyền, Suno hát lại tránh được gì, lộ trình lên Spotify/YouTube.
+9. **File MIDI nền cho GarageBand** — [docs/midi-guide.md](docs/midi-guide.md), tạo bằng `tools/make_midi.py` (trống zouk 3-3-2, trống cơm, bass, pad ngũ cung; 72–76 BPM).
 
 ## Kiến thức cốt lõi về Zouk (rút từ phân tích)
-- Nhịp **4/4**, tempo **76–90 BPM**, groove 16th chia **3-3-2**.
+- Nhịp **4/4**, tempo **72–76 BPM** (vùng an toàn trên sàn nhảy; 78–82 chỉ thỉnh thoảng), groove 16th chia **3-3-2**.
 - Nhịp gốc dễ chuyển: 4/4 > 2/4 > 6/8, 12/8 > 3/4. Nhịp tự do (quan họ, hò, ru) dùng làm sample a cappella hoặc warp vào lưới.
 - Tempo gốc 150–180 → **half-time** (giữ nguyên giọng hát, chỉ viết lại trống để cảm giác ở ~80). 60–75 → tăng nhẹ. 100–140 là vùng khó.
 
@@ -31,6 +32,9 @@ analysis-results/
   auler/ raffro/ kakah/ infinityzouk/   # prompt Suno cho từng bài
   bob-vu-style/             # công thức blend cho DJ Bob Vu + log thử nghiệm
 tools/analyze.py            # script phân tích audio
+tools/make_midi.py          # tạo file MIDI nền zouk (không cần cài thư viện)
+midi/                       # file MIDI đã tạo
+docs/                       # hướng dẫn: remix nhạc Việt, signature sound, MIDI, phát hành
 ```
 
 ## Chạy phân tích
