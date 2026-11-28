@@ -1,0 +1,207 @@
+{
+  "file": "iNFinitY Z - Between The Void.mp3",
+  "style_folder": "infinityzouk-style",
+  "tags": {
+    "genre": "Alternative Rock",
+    "comment": "https://soundcloud.com/infinity-zouk-976011055/between-the-void-2",
+    "album": "Eternal Beauty",
+    "title": "Between The Void",
+    "artist": "iNFinitY Z",
+    "date": "2026"
+  },
+  "bitrate_kbps": 255,
+  "duration_s": 276.2,
+  "tempo_bpm": 99.4,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "D# major",
+  "key_confidence": 0.734,
+  "loudness": {
+    "integrated_lufs": -9.7,
+    "loudness_range_lu": 3.9,
+    "true_peak_dbfs": 1.1
+  },
+  "spectral_centroid_hz": 2592,
+  "band_energy_ratio": {
+    "sub_20_60": 0.4843,
+    "bass_60_250": 0.4419,
+    "lowmid_250_2k": 0.0586,
+    "presence_2k_6k": 0.008,
+    "air_6k_11k": 0.0072
+  },
+  "harmonic_to_percussive": 3.29,
+  "onsets_per_second": 3.88,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "X.xXX.xXXxxXXxxx",
+    "snare_clap_mid": "Xx..Xx..Xx..Xx..",
+    "hihat_shaker": "Xx..X...X...Xx..",
+    "kick_values": [
+      1.0,
+      0.39,
+      0.47,
+      0.87,
+      0.67,
+      0.37,
+      0.44,
+      0.8,
+      0.84,
+      0.42,
+      0.46,
+      0.85,
+      0.68,
+      0.51,
+      0.49,
+      0.65
+    ],
+    "snare_values": [
+      0.89,
+      0.43,
+      0.37,
+      0.29,
+      0.79,
+      0.4,
+      0.3,
+      0.27,
+      0.83,
+      0.43,
+      0.35,
+      0.25,
+      1.0,
+      0.48,
+      0.35,
+      0.29
+    ],
+    "hat_values": [
+      0.91,
+      0.43,
+      0.27,
+      0.31,
+      0.85,
+      0.35,
+      0.24,
+      0.33,
+      0.88,
+      0.39,
+      0.3,
+      0.31,
+      1.0,
+      0.47,
+      0.3,
+      0.32
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 0.1,
+      "end": 19.7,
+      "energy": 0.33,
+      "low_end": 0.22,
+      "brightness_hz": 1303,
+      "level": "LOW"
+    },
+    {
+      "start": 19.7,
+      "end": 38.8,
+      "energy": 0.33,
+      "low_end": 0.2,
+      "brightness_hz": 2727,
+      "level": "LOW"
+    },
+    {
+      "start": 38.8,
+      "end": 58.5,
+      "energy": 0.34,
+      "low_end": 0.23,
+      "brightness_hz": 3139,
+      "level": "LOW"
+    },
+    {
+      "start": 58.5,
+      "end": 77.8,
+      "energy": 0.4,
+      "low_end": 0.28,
+      "brightness_hz": 2425,
+      "level": "MID"
+    },
+    {
+      "start": 77.8,
+      "end": 97.2,
+      "energy": 0.41,
+      "low_end": 0.31,
+      "brightness_hz": 2387,
+      "level": "MID"
+    },
+    {
+      "start": 97.2,
+      "end": 117.0,
+      "energy": 0.39,
+      "low_end": 0.27,
+      "brightness_hz": 2587,
+      "level": "MID"
+    },
+    {
+      "start": 117.0,
+      "end": 136.1,
+      "energy": 0.37,
+      "low_end": 0.24,
+      "brightness_hz": 2933,
+      "level": "MID"
+    },
+    {
+      "start": 136.1,
+      "end": 155.3,
+      "energy": 0.34,
+      "low_end": 0.22,
+      "brightness_hz": 2917,
+      "level": "LOW"
+    },
+    {
+      "start": 155.3,
+      "end": 175.1,
+      "energy": 0.48,
+      "low_end": 0.37,
+      "brightness_hz": 2552,
+      "level": "HIGH"
+    },
+    {
+      "start": 175.1,
+      "end": 194.3,
+      "energy": 0.41,
+      "low_end": 0.29,
+      "brightness_hz": 3107,
+      "level": "MID"
+    },
+    {
+      "start": 194.3,
+      "end": 213.5,
+      "energy": 0.48,
+      "low_end": 0.36,
+      "brightness_hz": 2602,
+      "level": "HIGH"
+    },
+    {
+      "start": 213.5,
+      "end": 233.0,
+      "energy": 0.42,
+      "low_end": 0.29,
+      "brightness_hz": 3017,
+      "level": "HIGH"
+    },
+    {
+      "start": 233.0,
+      "end": 252.2,
+      "energy": 0.48,
+      "low_end": 0.35,
+      "brightness_hz": 2710,
+      "level": "HIGH"
+    },
+    {
+      "start": 252.2,
+      "end": 276.2,
+      "energy": 0.3,
+      "low_end": 0.2,
+      "brightness_hz": 2032,
+      "level": "LOW"
+    }
+  ]
+}

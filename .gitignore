@@ -1,0 +1,12 @@
+# Reference audio is copyrighted — keep it local only
+zouk-training-set/**/*.mp3
+zouk-training-set/**/*.wav
+zouk-training-set/**/*.flac
+zouk-training-set/**/*.m4a
+zouk-training-set/**/*.aiff
+*.mp3
+*.wav
+
+.venv/
+__pycache__/
+.DS_Store

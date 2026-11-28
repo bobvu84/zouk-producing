@@ -1,0 +1,181 @@
+{
+  "file": "AULER - Good girl - Cloonee, Prospa (Auler's touch).mp3",
+  "style_folder": "auler-style",
+  "tags": {
+    "artist": "AULER",
+    "title": "Good girl - Cloonee, Prospa (Auler's touch)",
+    "comment": "https://soundcloud.com/danielauler/good-girl",
+    "date": "2026"
+  },
+  "bitrate_kbps": 323,
+  "duration_s": 247.9,
+  "tempo_bpm": 80.7,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "G# minor",
+  "key_confidence": 0.369,
+  "loudness": {
+    "integrated_lufs": -10.0,
+    "loudness_range_lu": 4.1,
+    "true_peak_dbfs": 0.6
+  },
+  "spectral_centroid_hz": 2148,
+  "band_energy_ratio": {
+    "sub_20_60": 0.5996,
+    "bass_60_250": 0.2889,
+    "lowmid_250_2k": 0.0897,
+    "presence_2k_6k": 0.0155,
+    "air_6k_11k": 0.0059
+  },
+  "harmonic_to_percussive": 6.16,
+  "onsets_per_second": 3.3,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "XxxX.Xxx.X.x.xxx",
+    "snare_clap_mid": "XxXXXxXXXXXXXxXX",
+    "hihat_shaker": "xXxXxxXXXXxXxxxX",
+    "kick_values": [
+      1.0,
+      0.48,
+      0.55,
+      0.84,
+      0.34,
+      0.75,
+      0.41,
+      0.64,
+      0.35,
+      0.73,
+      0.38,
+      0.64,
+      0.38,
+      0.62,
+      0.44,
+      0.46
+    ],
+    "snare_values": [
+      0.81,
+      0.58,
+      0.95,
+      0.69,
+      0.88,
+      0.49,
+      0.95,
+      1.0,
+      0.88,
+      0.66,
+      0.74,
+      0.67,
+      0.81,
+      0.49,
+      0.82,
+      0.98
+    ],
+    "hat_values": [
+      0.52,
+      0.73,
+      0.59,
+      0.93,
+      0.62,
+      0.65,
+      0.8,
+      1.0,
+      0.68,
+      0.73,
+      0.55,
+      0.82,
+      0.58,
+      0.63,
+      0.6,
+      0.84
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 0.1,
+      "end": 24.1,
+      "energy": 0.45,
+      "low_end": 0.23,
+      "brightness_hz": 2425,
+      "level": "LOW"
+    },
+    {
+      "start": 24.1,
+      "end": 48.1,
+      "energy": 0.47,
+      "low_end": 0.27,
+      "brightness_hz": 2057,
+      "level": "MID"
+    },
+    {
+      "start": 48.1,
+      "end": 72.1,
+      "energy": 0.46,
+      "low_end": 0.22,
+      "brightness_hz": 2069,
+      "level": "LOW"
+    },
+    {
+      "start": 72.1,
+      "end": 96.1,
+      "energy": 0.52,
+      "low_end": 0.34,
+      "brightness_hz": 2308,
+      "level": "MID"
+    },
+    {
+      "start": 96.1,
+      "end": 120.1,
+      "energy": 0.54,
+      "low_end": 0.36,
+      "brightness_hz": 1981,
+      "level": "HIGH"
+    },
+    {
+      "start": 120.1,
+      "end": 144.1,
+      "energy": 0.19,
+      "low_end": 0.03,
+      "brightness_hz": 2654,
+      "level": "LOW"
+    },
+    {
+      "start": 144.1,
+      "end": 168.1,
+      "energy": 0.56,
+      "low_end": 0.37,
+      "brightness_hz": 1392,
+      "level": "HIGH"
+    },
+    {
+      "start": 168.1,
+      "end": 192.1,
+      "energy": 0.53,
+      "low_end": 0.34,
+      "brightness_hz": 2217,
+      "level": "HIGH"
+    },
+    {
+      "start": 192.1,
+      "end": 216.1,
+      "energy": 0.57,
+      "low_end": 0.38,
+      "brightness_hz": 2107,
+      "level": "HIGH"
+    },
+    {
+      "start": 216.1,
+      "end": 239.7,
+      "energy": 0.5,
+      "low_end": 0.29,
+      "brightness_hz": 2162,
+      "level": "MID"
+    },
+    {
+      "start": 239.7,
+      "end": 247.9,
+      "energy": 0.03,
+      "low_end": 0.01,
+      "brightness_hz": 2452,
+      "level": "LOW"
+    }
+  ]
+}

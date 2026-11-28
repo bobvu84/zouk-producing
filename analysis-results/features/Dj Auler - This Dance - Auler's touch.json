@@ -1,0 +1,174 @@
+{
+  "file": "Dj Auler - This Dance - Auler's touch.mp3",
+  "style_folder": "auler-style",
+  "tags": {
+    "genre": "Ambient",
+    "title": "This Dance - Auler's touch",
+    "comment": "https://soundcloud.com/danielauler/this-dance-aulers-touch",
+    "artist": "Dj Auler",
+    "date": "2026"
+  },
+  "bitrate_kbps": 331,
+  "duration_s": 264.2,
+  "tempo_bpm": 76.0,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "D# major",
+  "key_confidence": 0.698,
+  "loudness": {
+    "integrated_lufs": -10.2,
+    "loudness_range_lu": 5.8,
+    "true_peak_dbfs": 1.4
+  },
+  "spectral_centroid_hz": 1675,
+  "band_energy_ratio": {
+    "sub_20_60": 0.3942,
+    "bass_60_250": 0.4902,
+    "lowmid_250_2k": 0.101,
+    "presence_2k_6k": 0.0089,
+    "air_6k_11k": 0.0051
+  },
+  "harmonic_to_percussive": 5.19,
+  "onsets_per_second": 4.11,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "Xx.XxX.X.X.X.XxX",
+    "snare_clap_mid": "X.X.X.X.x.x.X.X.",
+    "hihat_shaker": "x.X.X.X...xxX.X.",
+    "kick_values": [
+      1.0,
+      0.42,
+      0.37,
+      0.67,
+      0.49,
+      0.85,
+      0.4,
+      0.87,
+      0.33,
+      0.68,
+      0.38,
+      0.82,
+      0.38,
+      0.7,
+      0.64,
+      0.68
+    ],
+    "snare_values": [
+      1.0,
+      0.21,
+      0.79,
+      0.35,
+      0.66,
+      0.24,
+      0.69,
+      0.38,
+      0.41,
+      0.32,
+      0.63,
+      0.29,
+      0.69,
+      0.21,
+      0.82,
+      0.37
+    ],
+    "hat_values": [
+      0.63,
+      0.17,
+      0.81,
+      0.34,
+      0.66,
+      0.12,
+      0.75,
+      0.27,
+      0.31,
+      0.09,
+      0.6,
+      0.54,
+      1.0,
+      0.18,
+      0.92,
+      0.25
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 3.9,
+      "end": 29.3,
+      "energy": 0.36,
+      "low_end": 0.2,
+      "brightness_hz": 1491,
+      "level": "LOW"
+    },
+    {
+      "start": 29.3,
+      "end": 54.9,
+      "energy": 0.48,
+      "low_end": 0.29,
+      "brightness_hz": 1386,
+      "level": "HIGH"
+    },
+    {
+      "start": 54.9,
+      "end": 80.5,
+      "energy": 0.36,
+      "low_end": 0.17,
+      "brightness_hz": 1727,
+      "level": "LOW"
+    },
+    {
+      "start": 80.5,
+      "end": 106.1,
+      "energy": 0.37,
+      "low_end": 0.17,
+      "brightness_hz": 2013,
+      "level": "MID"
+    },
+    {
+      "start": 106.1,
+      "end": 131.7,
+      "energy": 0.51,
+      "low_end": 0.3,
+      "brightness_hz": 1858,
+      "level": "HIGH"
+    },
+    {
+      "start": 131.7,
+      "end": 157.3,
+      "energy": 0.47,
+      "low_end": 0.29,
+      "brightness_hz": 754,
+      "level": "HIGH"
+    },
+    {
+      "start": 157.3,
+      "end": 182.9,
+      "energy": 0.2,
+      "low_end": 0.09,
+      "brightness_hz": 1564,
+      "level": "LOW"
+    },
+    {
+      "start": 182.9,
+      "end": 208.5,
+      "energy": 0.46,
+      "low_end": 0.28,
+      "brightness_hz": 1657,
+      "level": "MID"
+    },
+    {
+      "start": 208.5,
+      "end": 234.1,
+      "energy": 0.45,
+      "low_end": 0.28,
+      "brightness_hz": 1704,
+      "level": "MID"
+    },
+    {
+      "start": 234.1,
+      "end": 264.2,
+      "energy": 0.18,
+      "low_end": 0.1,
+      "brightness_hz": 2223,
+      "level": "LOW"
+    }
+  ]
+}

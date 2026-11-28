@@ -1,0 +1,199 @@
+{
+  "file": "DJ RAFFRO - Still Loving You (Ritual Zouk Edit by DJ Raffro).mp3",
+  "style_folder": "raffro-style",
+  "tags": {
+    "genre": "World",
+    "comment": "https://soundcloud.com/user-285532909/still-loving-you-ritual-zouk-edit-by-dj-raffro",
+    "album": "Eletrozouk",
+    "title": "Still Loving You (Ritual Zouk Edit by DJ Raffro)",
+    "artist": "DJ RAFFRO",
+    "date": "2026"
+  },
+  "bitrate_kbps": 335,
+  "duration_s": 288.7,
+  "tempo_bpm": 83.4,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "G# minor",
+  "key_confidence": 0.735,
+  "loudness": {
+    "integrated_lufs": -10.2,
+    "loudness_range_lu": 5.4,
+    "true_peak_dbfs": 1.7
+  },
+  "spectral_centroid_hz": 2110,
+  "band_energy_ratio": {
+    "sub_20_60": 0.2019,
+    "bass_60_250": 0.3836,
+    "lowmid_250_2k": 0.3608,
+    "presence_2k_6k": 0.0404,
+    "air_6k_11k": 0.0132
+  },
+  "harmonic_to_percussive": 5.15,
+  "onsets_per_second": 3.55,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "XxxxX.X.xxx.X..x",
+    "snare_clap_mid": ".XxXxXxX.XXxxXxX",
+    "hihat_shaker": ".XXxxXXX.XXxxXXX",
+    "kick_values": [
+      1.0,
+      0.44,
+      0.44,
+      0.43,
+      0.69,
+      0.36,
+      0.71,
+      0.38,
+      0.63,
+      0.43,
+      0.4,
+      0.38,
+      0.77,
+      0.39,
+      0.36,
+      0.41
+    ],
+    "snare_values": [
+      0.38,
+      0.75,
+      0.65,
+      0.67,
+      0.47,
+      0.73,
+      0.64,
+      0.76,
+      0.31,
+      1.0,
+      0.69,
+      0.57,
+      0.45,
+      0.72,
+      0.63,
+      0.77
+    ],
+    "hat_values": [
+      0.39,
+      0.96,
+      0.92,
+      0.6,
+      0.54,
+      0.85,
+      0.68,
+      0.86,
+      0.35,
+      1.0,
+      0.91,
+      0.64,
+      0.5,
+      0.9,
+      0.69,
+      0.83
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 10.2,
+      "end": 33.2,
+      "energy": 0.38,
+      "low_end": 0.1,
+      "brightness_hz": 1263,
+      "level": "LOW"
+    },
+    {
+      "start": 33.2,
+      "end": 56.3,
+      "energy": 0.33,
+      "low_end": 0.09,
+      "brightness_hz": 1419,
+      "level": "LOW"
+    },
+    {
+      "start": 56.3,
+      "end": 79.8,
+      "energy": 0.38,
+      "low_end": 0.08,
+      "brightness_hz": 1619,
+      "level": "LOW"
+    },
+    {
+      "start": 79.8,
+      "end": 103.0,
+      "energy": 0.48,
+      "low_end": 0.29,
+      "brightness_hz": 2319,
+      "level": "MID"
+    },
+    {
+      "start": 103.0,
+      "end": 126.1,
+      "energy": 0.49,
+      "low_end": 0.18,
+      "brightness_hz": 2666,
+      "level": "MID"
+    },
+    {
+      "start": 126.1,
+      "end": 149.2,
+      "energy": 0.56,
+      "low_end": 0.34,
+      "brightness_hz": 2424,
+      "level": "HIGH"
+    },
+    {
+      "start": 149.2,
+      "end": 172.3,
+      "energy": 0.57,
+      "low_end": 0.4,
+      "brightness_hz": 2385,
+      "level": "HIGH"
+    },
+    {
+      "start": 172.3,
+      "end": 195.5,
+      "energy": 0.55,
+      "low_end": 0.34,
+      "brightness_hz": 2581,
+      "level": "HIGH"
+    },
+    {
+      "start": 195.5,
+      "end": 218.6,
+      "energy": 0.39,
+      "low_end": 0.2,
+      "brightness_hz": 2032,
+      "level": "MID"
+    },
+    {
+      "start": 218.6,
+      "end": 241.7,
+      "energy": 0.54,
+      "low_end": 0.31,
+      "brightness_hz": 2304,
+      "level": "HIGH"
+    },
+    {
+      "start": 241.7,
+      "end": 264.9,
+      "energy": 0.5,
+      "low_end": 0.19,
+      "brightness_hz": 2787,
+      "level": "MID"
+    },
+    {
+      "start": 264.9,
+      "end": 288.0,
+      "energy": 0.46,
+      "low_end": 0.23,
+      "brightness_hz": 2061,
+      "level": "MID"
+    },
+    {
+      "start": 288.0,
+      "end": 288.7,
+      "energy": 0.04,
+      "low_end": 0.0,
+      "brightness_hz": 2375,
+      "level": "LOW"
+    }
+  ]
+}

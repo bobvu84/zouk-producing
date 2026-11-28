@@ -1,0 +1,26 @@
+# CLAUDE.md — zouk-producing
+
+## Goal
+Help DJ Bob Vu create Brazilian Zouk tracks with Suno AI by learning from reference DJs (Auler, Raffro, Kakah, iNFinitY Z). Output = Suno prompts, not audio. The user writes in Vietnamese: write explanations in Vietnamese, and write the Suno prompt blocks themselves in English (Suno follows English style tags best).
+
+## Layout
+- `zouk-training-set/<dj>-style/*.mp3` — reference audio. **Gitignored (copyrighted). Never commit audio.**
+- `tools/analyze.py` — measures features → `analysis-results/features/<track>.json`.
+- `analysis-results/00-style-dna.md` — cross-DJ comparison table and style portraits. Update it when tracks are added.
+- `analysis-results/<dj>/NN-<slug>.md` — one Suno prompt file per reference track.
+- `analysis-results/bob-vu-style/README.md` — blended "Bob Vu" formulas + experiment log.
+
+## Workflow for a new reference track
+1. Run `python tools/analyze.py zouk-training-set analysis-results/features` (needs ffmpeg + `requirements.txt`).
+2. Read the track's JSON. Check the tempo: zouk sits ~74–96 BPM. If librosa gives ~99 or ~150–190, suspect 4:3 or 2× ambiguity and flag it with ⚠ instead of stating it as fact.
+3. Write `analysis-results/<dj>/NN-<slug>.md` using the existing per-track template: measured table → section map (8-bar blocks with mm:ss) → interpretation → Style of Music → Exclude Styles → Lyrics/Structure meta tags → settings → iteration tips.
+4. Add the row to `00-style-dna.md`.
+
+## Suno prompt rules
+- Never put artist names in prompts (Suno blocks them) and never use copyrighted lyrics: use `(lyrics)` placeholders or describe the sound instead.
+- Style field: genre + BPM + key first, then mood/vocal/instruments, then mix notes. Keep it under ~1000 chars.
+- Structure via meta tags in the Lyrics field: `[Intro: ...]`, `[Verse]`, `[Build]`, `[Drop]`, `[Breakdown: bass out]`, `[Outro]`, `[End]`.
+- Map measured features to words. Sub ratio > 45% → "deep heavy sub bass"; centroid < 2000 Hz → "dark/warm mix, little high end"; centroid > 2800 → "bright, airy"; LUFS > -10 → "loud club master"; LUFS < -14 → "open dynamic mix"; a section with low_end ≈ 0 → "breakdown where the bass drops out".
+
+## Honesty
+The analysis is signal measurement, not listening. Instruments, vocals and mood are inferences from the numbers, titles and ID3 tags. Say so, and ask the user to confirm by ear when it matters.

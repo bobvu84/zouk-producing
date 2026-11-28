@@ -1,0 +1,166 @@
+{
+  "file": "AULER - She can love u - Rafael (Auler's touch).mp3",
+  "style_folder": "auler-style",
+  "tags": {
+    "genre": "ElectroZouk",
+    "title": "She can love u - Rafael (Auler's touch)",
+    "comment": "https://soundcloud.com/danielauler/she-can-love-u-aulers-touch",
+    "artist": "AULER",
+    "date": "2026"
+  },
+  "bitrate_kbps": 326,
+  "duration_s": 223.3,
+  "tempo_bpm": 78.3,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "G minor",
+  "key_confidence": 0.543,
+  "loudness": {
+    "integrated_lufs": -10.7,
+    "loudness_range_lu": 8.3,
+    "true_peak_dbfs": 1.2
+  },
+  "spectral_centroid_hz": 2278,
+  "band_energy_ratio": {
+    "sub_20_60": 0.4342,
+    "bass_60_250": 0.3954,
+    "lowmid_250_2k": 0.1352,
+    "presence_2k_6k": 0.026,
+    "air_6k_11k": 0.0088
+  },
+  "harmonic_to_percussive": 2.53,
+  "onsets_per_second": 3.16,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "XX.XxxxxXX.xxxxx",
+    "snare_clap_mid": "X.xXX.xXX.xXX.xX",
+    "hihat_shaker": "X..XX.xxXxxXX.xx",
+    "kick_values": [
+      1.0,
+      0.74,
+      0.23,
+      0.67,
+      0.41,
+      0.64,
+      0.42,
+      0.41,
+      0.99,
+      0.81,
+      0.22,
+      0.62,
+      0.48,
+      0.64,
+      0.46,
+      0.41
+    ],
+    "snare_values": [
+      0.9,
+      0.3,
+      0.48,
+      0.73,
+      0.83,
+      0.24,
+      0.61,
+      0.78,
+      1.0,
+      0.32,
+      0.58,
+      0.8,
+      0.89,
+      0.24,
+      0.59,
+      0.66
+    ],
+    "hat_values": [
+      0.89,
+      0.4,
+      0.36,
+      0.79,
+      0.67,
+      0.28,
+      0.5,
+      0.63,
+      1.0,
+      0.42,
+      0.5,
+      0.74,
+      0.87,
+      0.28,
+      0.46,
+      0.54
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 0.1,
+      "end": 24.7,
+      "energy": 0.16,
+      "low_end": 0.06,
+      "brightness_hz": 2831,
+      "level": "LOW"
+    },
+    {
+      "start": 24.7,
+      "end": 49.3,
+      "energy": 0.37,
+      "low_end": 0.21,
+      "brightness_hz": 2141,
+      "level": "HIGH"
+    },
+    {
+      "start": 49.3,
+      "end": 73.9,
+      "energy": 0.48,
+      "low_end": 0.34,
+      "brightness_hz": 1765,
+      "level": "HIGH"
+    },
+    {
+      "start": 73.9,
+      "end": 98.5,
+      "energy": 0.33,
+      "low_end": 0.2,
+      "brightness_hz": 2022,
+      "level": "MID"
+    },
+    {
+      "start": 98.5,
+      "end": 123.2,
+      "energy": 0.1,
+      "low_end": 0.0,
+      "brightness_hz": 2286,
+      "level": "LOW"
+    },
+    {
+      "start": 123.2,
+      "end": 148.2,
+      "energy": 0.26,
+      "low_end": 0.1,
+      "brightness_hz": 2582,
+      "level": "MID"
+    },
+    {
+      "start": 148.2,
+      "end": 172.8,
+      "energy": 0.47,
+      "low_end": 0.33,
+      "brightness_hz": 1874,
+      "level": "HIGH"
+    },
+    {
+      "start": 172.8,
+      "end": 197.8,
+      "energy": 0.37,
+      "low_end": 0.26,
+      "brightness_hz": 2161,
+      "level": "HIGH"
+    },
+    {
+      "start": 197.8,
+      "end": 223.3,
+      "energy": 0.09,
+      "low_end": 0.03,
+      "brightness_hz": 2816,
+      "level": "LOW"
+    }
+  ]
+}

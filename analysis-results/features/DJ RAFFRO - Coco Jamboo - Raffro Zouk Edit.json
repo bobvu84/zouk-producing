@@ -1,0 +1,215 @@
+{
+  "file": "DJ RAFFRO - Coco Jamboo - Raffro Zouk Edit.mp3",
+  "style_folder": "raffro-style",
+  "tags": {
+    "genre": "World",
+    "comment": "https://soundcloud.com/user-285532909/coco-jamboo-raffro-zouk-edit",
+    "album": "Eletrozouk",
+    "title": "Coco Jamboo - Raffro Zouk Edit",
+    "artist": "DJ RAFFRO",
+    "date": "2026"
+  },
+  "bitrate_kbps": 327,
+  "duration_s": 360.4,
+  "tempo_bpm": 80.7,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "D major",
+  "key_confidence": 0.798,
+  "loudness": {
+    "integrated_lufs": -15.7,
+    "loudness_range_lu": 4.9,
+    "true_peak_dbfs": -1.0
+  },
+  "spectral_centroid_hz": 3353,
+  "band_energy_ratio": {
+    "sub_20_60": 0.3843,
+    "bass_60_250": 0.3542,
+    "lowmid_250_2k": 0.1719,
+    "presence_2k_6k": 0.0669,
+    "air_6k_11k": 0.0224
+  },
+  "harmonic_to_percussive": 5.6,
+  "onsets_per_second": 3.56,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "X.x.Xxx.X.x.X.X.",
+    "snare_clap_mid": "xXXXxXXXxXXXxXXX",
+    "hihat_shaker": "XXXXxXXXxXXXXXXX",
+    "kick_values": [
+      1.0,
+      0.36,
+      0.56,
+      0.36,
+      0.75,
+      0.42,
+      0.52,
+      0.34,
+      0.7,
+      0.38,
+      0.59,
+      0.33,
+      0.75,
+      0.37,
+      0.69,
+      0.35
+    ],
+    "snare_values": [
+      0.56,
+      0.92,
+      0.78,
+      0.93,
+      0.53,
+      0.87,
+      0.76,
+      0.85,
+      0.51,
+      0.89,
+      0.75,
+      1.0,
+      0.52,
+      0.89,
+      0.77,
+      0.85
+    ],
+    "hat_values": [
+      0.71,
+      0.99,
+      0.84,
+      0.96,
+      0.6,
+      0.93,
+      0.77,
+      0.95,
+      0.62,
+      0.99,
+      0.84,
+      0.95,
+      0.66,
+      0.99,
+      0.84,
+      1.0
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 13.0,
+      "end": 36.8,
+      "energy": 0.17,
+      "low_end": 0.01,
+      "brightness_hz": 2726,
+      "level": "LOW"
+    },
+    {
+      "start": 36.8,
+      "end": 61.1,
+      "energy": 0.17,
+      "low_end": 0.04,
+      "brightness_hz": 3226,
+      "level": "LOW"
+    },
+    {
+      "start": 61.1,
+      "end": 85.0,
+      "energy": 0.18,
+      "low_end": 0.03,
+      "brightness_hz": 3306,
+      "level": "LOW"
+    },
+    {
+      "start": 85.0,
+      "end": 109.2,
+      "energy": 0.18,
+      "low_end": 0.03,
+      "brightness_hz": 3221,
+      "level": "LOW"
+    },
+    {
+      "start": 109.2,
+      "end": 133.0,
+      "energy": 0.33,
+      "low_end": 0.24,
+      "brightness_hz": 3056,
+      "level": "MID"
+    },
+    {
+      "start": 133.0,
+      "end": 157.0,
+      "energy": 0.36,
+      "low_end": 0.25,
+      "brightness_hz": 3308,
+      "level": "HIGH"
+    },
+    {
+      "start": 157.0,
+      "end": 181.0,
+      "energy": 0.37,
+      "low_end": 0.25,
+      "brightness_hz": 3296,
+      "level": "HIGH"
+    },
+    {
+      "start": 181.0,
+      "end": 205.0,
+      "energy": 0.36,
+      "low_end": 0.25,
+      "brightness_hz": 3464,
+      "level": "HIGH"
+    },
+    {
+      "start": 205.0,
+      "end": 228.6,
+      "energy": 0.24,
+      "low_end": 0.13,
+      "brightness_hz": 3967,
+      "level": "MID"
+    },
+    {
+      "start": 228.6,
+      "end": 252.3,
+      "energy": 0.25,
+      "low_end": 0.13,
+      "brightness_hz": 3671,
+      "level": "MID"
+    },
+    {
+      "start": 252.3,
+      "end": 276.3,
+      "energy": 0.31,
+      "low_end": 0.22,
+      "brightness_hz": 3387,
+      "level": "MID"
+    },
+    {
+      "start": 276.3,
+      "end": 300.3,
+      "energy": 0.23,
+      "low_end": 0.09,
+      "brightness_hz": 3727,
+      "level": "LOW"
+    },
+    {
+      "start": 300.3,
+      "end": 324.3,
+      "energy": 0.35,
+      "low_end": 0.25,
+      "brightness_hz": 3582,
+      "level": "HIGH"
+    },
+    {
+      "start": 324.3,
+      "end": 348.3,
+      "energy": 0.34,
+      "low_end": 0.25,
+      "brightness_hz": 3441,
+      "level": "HIGH"
+    },
+    {
+      "start": 348.3,
+      "end": 360.4,
+      "energy": 0.25,
+      "low_end": 0.19,
+      "brightness_hz": 2768,
+      "level": "MID"
+    }
+  ]
+}

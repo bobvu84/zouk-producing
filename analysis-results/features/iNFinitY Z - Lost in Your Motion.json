@@ -1,0 +1,215 @@
+{
+  "file": "iNFinitY Z - Lost in Your Motion.mp3",
+  "style_folder": "infinityzouk-style",
+  "tags": {
+    "genre": "Zouk， Neozouk",
+    "comment": "https://soundcloud.com/infinity-zouk-976011055/lost-in-your-motion-3",
+    "album": "Lost In The Infinite",
+    "title": "Lost in Your Motion",
+    "artist": "iNFinitY Z",
+    "date": "2026"
+  },
+  "bitrate_kbps": 336,
+  "duration_s": 289.8,
+  "tempo_bpm": 99.4,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "D# minor",
+  "key_confidence": 0.511,
+  "loudness": {
+    "integrated_lufs": -9.8,
+    "loudness_range_lu": 3.8,
+    "true_peak_dbfs": 0.5
+  },
+  "spectral_centroid_hz": 2774,
+  "band_energy_ratio": {
+    "sub_20_60": 0.3143,
+    "bass_60_250": 0.3247,
+    "lowmid_250_2k": 0.2888,
+    "presence_2k_6k": 0.046,
+    "air_6k_11k": 0.0261
+  },
+  "harmonic_to_percussive": 2.35,
+  "onsets_per_second": 3.21,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "XxxXXxxXXxxXXxxX",
+    "snare_clap_mid": "Xxx.Xxx.Xxx.Xxxx",
+    "hihat_shaker": "X...X...X...X...",
+    "kick_values": [
+      1.0,
+      0.5,
+      0.59,
+      0.95,
+      0.73,
+      0.6,
+      0.58,
+      0.94,
+      0.89,
+      0.52,
+      0.59,
+      0.82,
+      0.81,
+      0.58,
+      0.59,
+      0.84
+    ],
+    "snare_values": [
+      0.95,
+      0.59,
+      0.45,
+      0.38,
+      0.86,
+      0.56,
+      0.46,
+      0.38,
+      0.95,
+      0.59,
+      0.45,
+      0.39,
+      1.0,
+      0.59,
+      0.48,
+      0.41
+    ],
+    "hat_values": [
+      1.0,
+      0.36,
+      0.3,
+      0.36,
+      1.0,
+      0.33,
+      0.29,
+      0.34,
+      0.82,
+      0.39,
+      0.31,
+      0.36,
+      0.95,
+      0.38,
+      0.32,
+      0.32
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 8.5,
+      "end": 27.5,
+      "energy": 0.24,
+      "low_end": 0.02,
+      "brightness_hz": 1411,
+      "level": "LOW"
+    },
+    {
+      "start": 27.5,
+      "end": 46.5,
+      "energy": 0.42,
+      "low_end": 0.19,
+      "brightness_hz": 2061,
+      "level": "MID"
+    },
+    {
+      "start": 46.5,
+      "end": 66.3,
+      "energy": 0.41,
+      "low_end": 0.18,
+      "brightness_hz": 2652,
+      "level": "MID"
+    },
+    {
+      "start": 66.3,
+      "end": 85.5,
+      "energy": 0.44,
+      "low_end": 0.19,
+      "brightness_hz": 2774,
+      "level": "HIGH"
+    },
+    {
+      "start": 85.5,
+      "end": 104.9,
+      "energy": 0.46,
+      "low_end": 0.19,
+      "brightness_hz": 2908,
+      "level": "HIGH"
+    },
+    {
+      "start": 104.9,
+      "end": 123.9,
+      "energy": 0.48,
+      "low_end": 0.24,
+      "brightness_hz": 3055,
+      "level": "HIGH"
+    },
+    {
+      "start": 123.9,
+      "end": 143.7,
+      "energy": 0.44,
+      "low_end": 0.2,
+      "brightness_hz": 2795,
+      "level": "HIGH"
+    },
+    {
+      "start": 143.7,
+      "end": 163.7,
+      "energy": 0.43,
+      "low_end": 0.2,
+      "brightness_hz": 3037,
+      "level": "MID"
+    },
+    {
+      "start": 163.7,
+      "end": 182.9,
+      "energy": 0.43,
+      "low_end": 0.21,
+      "brightness_hz": 3222,
+      "level": "MID"
+    },
+    {
+      "start": 182.9,
+      "end": 202.7,
+      "energy": 0.4,
+      "low_end": 0.16,
+      "brightness_hz": 2942,
+      "level": "LOW"
+    },
+    {
+      "start": 202.7,
+      "end": 222.3,
+      "energy": 0.35,
+      "low_end": 0.04,
+      "brightness_hz": 2847,
+      "level": "LOW"
+    },
+    {
+      "start": 222.3,
+      "end": 241.5,
+      "energy": 0.41,
+      "low_end": 0.22,
+      "brightness_hz": 3300,
+      "level": "MID"
+    },
+    {
+      "start": 241.5,
+      "end": 260.9,
+      "energy": 0.45,
+      "low_end": 0.22,
+      "brightness_hz": 3453,
+      "level": "HIGH"
+    },
+    {
+      "start": 260.9,
+      "end": 280.1,
+      "energy": 0.39,
+      "low_end": 0.24,
+      "brightness_hz": 2981,
+      "level": "LOW"
+    },
+    {
+      "start": 280.1,
+      "end": 289.8,
+      "energy": 0.22,
+      "low_end": 0.12,
+      "brightness_hz": 2984,
+      "level": "LOW"
+    }
+  ]
+}
