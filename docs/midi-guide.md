@@ -1,5 +1,7 @@
 # File MIDI nền zouk — dùng với GarageBand (v1, 2026-11-28)
 
+Thuật ngữ (MIDI, track, velocity, master…) giải thích trong [producing-glossary.md](producing-glossary.md).
+
 File MIDI không phải âm thanh. Nó là **bản nhạc điện tử**: nốt nào, lúc nào, mạnh hay nhẹ. Kéo vào DAW thì DAW sẽ chơi bằng nhạc cụ ảo bạn chọn. Vì vậy bạn có thể đổi tiếng trống, sửa từng nốt, đổi tempo hay tông thoải mái mà không mất chất lượng.
 
 ## File có sẵn
@@ -8,10 +10,13 @@ File MIDI không phải âm thanh. Nó là **bản nhạc điện tử**: nốt 
 | `midi/trong-com-bright-75bpm.mid` | Bright: Cadd9 → Am7 → Dsus4 → Gsus2 | 75 | 4:16 |
 | `midi/trong-com-dark-72bpm.mid` | Dark: Am7 → Am7 → Gsus2 → Asus4 | 72 | 4:27 |
 
-Tất cả hợp âm nằm trong ngũ cung **C – D – E – G – A** (xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md)).
+Các file giọng C dùng ngũ cung **C – D – E – G – A** (hợp bản Hòa tấu, C major). **Các file `-F-` dùng ngũ cung F – G – A – C – D, khớp bản Trống Cơm truyền thống (F major) → nên dùng các file này.** Tất cả hợp âm đều nằm trong ngũ cung (xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md)).
 
 | `midi/trong-com-heavy-75bpm.mid` | Bright + **heavy** (sub 808 ngân dài, kick mạnh, chất Auler) | 75 | 4:16 |
 | `midi/trong-com-dark-heavy-72bpm.mid` | Dark + **heavy** | 72 | 4:27 |
+| **`midi/trong-com-F-bright-74bpm.mid`** | Bright, **giọng F** (khớp bản Nguyễn Lan Hương): Fadd9 → Dm7 → Gsus4 → Csus2 | 74 | 4:20 |
+| **`midi/trong-com-F-heavy-74bpm.mid`** | Bright + heavy, giọng F | 74 | 4:20 |
+| **`midi/trong-com-F-dark-heavy-72bpm.mid`** | Dark + heavy, giọng F (ngũ cung Rê thứ): Dm7 → Dm7 → Csus2 → Dsus4 | 72 | 4:27 |
 
 ## Vì sao nghe "không mạnh như Auler"?
 MIDI chỉ là **nốt**. Độ "mạnh" đến từ **tiếng nhạc cụ + mix + master**. Số đo các bài Auler:

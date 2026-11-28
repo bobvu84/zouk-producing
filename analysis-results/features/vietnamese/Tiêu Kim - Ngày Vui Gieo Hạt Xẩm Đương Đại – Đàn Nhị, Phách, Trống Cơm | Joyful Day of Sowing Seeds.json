@@ -1,0 +1,183 @@
+{
+  "file": "Tiêu Kim - Ngày Vui Gieo Hạt Xẩm Đương Đại – Đàn Nhị, Phách, Trống Cơm | Joyful Day of Sowing Seeds.mp3",
+  "style_folder": "trong com",
+  "tags": {
+    "comment": "https://soundcloud.com/tieu-kim-tieu-khong/nga-y-vui-gieo-ha-t-xa-m-u-o",
+    "album": "Jukebox",
+    "genre": "Folk & Singer-Songwriter",
+    "title": "Ngày Vui Gieo Hạt Xẩm Đương Đại – Đàn Nhị, Phách, Trống Cơm | Joyful Day of Sowing Seeds",
+    "artist": "Tiêu Kim",
+    "date": "2026"
+  },
+  "bitrate_kbps": 324,
+  "duration_s": 211.7,
+  "tempo_bpm": 99.4,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "D major",
+  "key_confidence": 0.66,
+  "loudness": {
+    "integrated_lufs": -14.5,
+    "loudness_range_lu": 5.5,
+    "true_peak_dbfs": 0.5
+  },
+  "spectral_centroid_hz": 1867,
+  "band_energy_ratio": {
+    "sub_20_60": 0.2062,
+    "bass_60_250": 0.3343,
+    "lowmid_250_2k": 0.4427,
+    "presence_2k_6k": 0.0099,
+    "air_6k_11k": 0.0068
+  },
+  "harmonic_to_percussive": 3.7,
+  "onsets_per_second": 4.31,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "X.....x.X.....X.",
+    "snare_clap_mid": "xXXXxXxXxXXXxXxX",
+    "hihat_shaker": ".XxXxX.X.XxXxXxX",
+    "kick_values": [
+      1.0,
+      0.22,
+      0.3,
+      0.28,
+      0.29,
+      0.36,
+      0.64,
+      0.29,
+      0.86,
+      0.23,
+      0.24,
+      0.31,
+      0.27,
+      0.36,
+      0.82,
+      0.24
+    ],
+    "snare_values": [
+      0.5,
+      0.81,
+      0.7,
+      0.97,
+      0.59,
+      0.85,
+      0.54,
+      0.77,
+      0.42,
+      0.82,
+      0.73,
+      1.0,
+      0.56,
+      0.85,
+      0.63,
+      0.8
+    ],
+    "hat_values": [
+      0.35,
+      0.85,
+      0.48,
+      0.92,
+      0.54,
+      0.73,
+      0.38,
+      0.9,
+      0.34,
+      0.91,
+      0.6,
+      1.0,
+      0.6,
+      0.78,
+      0.45,
+      0.95
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 2.5,
+      "end": 21.7,
+      "energy": 0.21,
+      "low_end": 0.02,
+      "brightness_hz": 1363,
+      "level": "LOW"
+    },
+    {
+      "start": 21.7,
+      "end": 40.9,
+      "energy": 0.33,
+      "low_end": 0.11,
+      "brightness_hz": 1768,
+      "level": "LOW"
+    },
+    {
+      "start": 40.9,
+      "end": 60.1,
+      "energy": 0.32,
+      "low_end": 0.1,
+      "brightness_hz": 1809,
+      "level": "LOW"
+    },
+    {
+      "start": 60.1,
+      "end": 79.3,
+      "energy": 0.37,
+      "low_end": 0.11,
+      "brightness_hz": 1866,
+      "level": "MID"
+    },
+    {
+      "start": 79.3,
+      "end": 98.5,
+      "energy": 0.41,
+      "low_end": 0.15,
+      "brightness_hz": 1920,
+      "level": "MID"
+    },
+    {
+      "start": 98.5,
+      "end": 117.7,
+      "energy": 0.36,
+      "low_end": 0.1,
+      "brightness_hz": 2046,
+      "level": "LOW"
+    },
+    {
+      "start": 117.7,
+      "end": 136.9,
+      "energy": 0.42,
+      "low_end": 0.13,
+      "brightness_hz": 1716,
+      "level": "HIGH"
+    },
+    {
+      "start": 136.9,
+      "end": 156.1,
+      "energy": 0.42,
+      "low_end": 0.16,
+      "brightness_hz": 2048,
+      "level": "HIGH"
+    },
+    {
+      "start": 156.1,
+      "end": 175.3,
+      "energy": 0.46,
+      "low_end": 0.17,
+      "brightness_hz": 2276,
+      "level": "HIGH"
+    },
+    {
+      "start": 175.3,
+      "end": 194.5,
+      "energy": 0.48,
+      "low_end": 0.21,
+      "brightness_hz": 1916,
+      "level": "HIGH"
+    },
+    {
+      "start": 194.5,
+      "end": 211.6,
+      "energy": 0.44,
+      "low_end": 0.17,
+      "brightness_hz": 1517,
+      "level": "HIGH"
+    }
+  ]
+}

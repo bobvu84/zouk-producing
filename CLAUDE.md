@@ -3,6 +3,10 @@
 ## Goal
 Help DJ Bob Vu create Brazilian Zouk tracks with Suno AI by learning from reference DJs (Auler, Raffro, Kakah, iNFinitY Z). Output = Suno prompts, not audio. The user writes in Vietnamese: write explanations in Vietnamese, and write the Suno prompt blocks themselves in English (Suno follows English style tags best).
 
+## Writing style for docs
+- Vietnamese docs must annotate each technical term with its English equivalent, e.g. **thanh âm lượng (fader)**, **số chỉ nhịp (time signature)**. The user asked for this explicitly so they can follow English tutorials and DAW menus.
+- Link unfamiliar terms to `docs/producing-glossary.md`; add new terms there instead of re-explaining them in each file.
+
 ## Layout
 - `zouk-training-set/<dj>-style/*.mp3` — reference audio. **Gitignored (copyrighted). Never commit audio.**
 - `tools/analyze.py` — measures features → `analysis-results/features/<track>.json`.

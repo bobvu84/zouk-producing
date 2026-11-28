@@ -1,0 +1,182 @@
+{
+  "file": "Trống Cơm (Anh Trai Vượt Ngàn Chông Gai version).mp3",
+  "style_folder": "trong com",
+  "tags": {
+    "genre": "Pop",
+    "title": "Trống Cơm (Anh Trai Vượt Ngàn Chông Gai version)",
+    "comment": "https://soundcloud.com/nguy-n-c-anh-182056846/trong-com-anh-trai-vuot-ngan-trong-gai-version",
+    "artist": "Fly D",
+    "date": "2024"
+  },
+  "bitrate_kbps": 321,
+  "duration_s": 233.8,
+  "tempo_bpm": 89.1,
+  "tempo_note": "librosa estimate; zouk usually sits 75-95 BPM, so a value near 150-190 means double-time detection",
+  "key": "G minor",
+  "key_confidence": 0.635,
+  "loudness": {
+    "integrated_lufs": -13.1,
+    "loudness_range_lu": 12.2,
+    "true_peak_dbfs": 0.2
+  },
+  "spectral_centroid_hz": 2292,
+  "band_energy_ratio": {
+    "sub_20_60": 0.2186,
+    "bass_60_250": 0.3095,
+    "lowmid_250_2k": 0.41,
+    "presence_2k_6k": 0.0482,
+    "air_6k_11k": 0.0112
+  },
+  "harmonic_to_percussive": 2.16,
+  "onsets_per_second": 3.08,
+  "rhythm_16th_grid": {
+    "legend": "16 steps = 1 bar of 4/4, rotated so strongest kick = step 1; X strong, x medium, . weak",
+    "kick": "XXXXXXXXXxXXXXXX",
+    "snare_clap_mid": "XXXXXXXXXXXXXXXX",
+    "hihat_shaker": "XXXXXXXXXXXXXXXX",
+    "kick_values": [
+      1.0,
+      0.73,
+      0.88,
+      0.87,
+      0.77,
+      0.76,
+      1.0,
+      0.76,
+      0.72,
+      0.64,
+      1.0,
+      0.74,
+      0.89,
+      0.87,
+      0.72,
+      0.74
+    ],
+    "snare_values": [
+      0.9,
+      0.89,
+      0.99,
+      0.95,
+      0.93,
+      1.0,
+      0.97,
+      0.97,
+      0.96,
+      0.95,
+      0.95,
+      0.94,
+      0.99,
+      0.98,
+      0.99,
+      0.97
+    ],
+    "hat_values": [
+      0.71,
+      0.81,
+      0.89,
+      0.93,
+      0.8,
+      0.76,
+      0.87,
+      1.0,
+      0.73,
+      0.79,
+      0.85,
+      0.94,
+      0.78,
+      1.0,
+      0.82,
+      0.89
+    ]
+  },
+  "sections_8bar": [
+    {
+      "start": 0.5,
+      "end": 22.3,
+      "energy": 0.19,
+      "low_end": 0.06,
+      "brightness_hz": 2198,
+      "level": "LOW"
+    },
+    {
+      "start": 22.3,
+      "end": 44.2,
+      "energy": 0.27,
+      "low_end": 0.13,
+      "brightness_hz": 2409,
+      "level": "MID"
+    },
+    {
+      "start": 44.2,
+      "end": 66.0,
+      "energy": 0.25,
+      "low_end": 0.1,
+      "brightness_hz": 2192,
+      "level": "LOW"
+    },
+    {
+      "start": 66.0,
+      "end": 87.7,
+      "energy": 0.28,
+      "low_end": 0.09,
+      "brightness_hz": 2313,
+      "level": "MID"
+    },
+    {
+      "start": 87.7,
+      "end": 108.6,
+      "energy": 0.18,
+      "low_end": 0.01,
+      "brightness_hz": 2370,
+      "level": "LOW"
+    },
+    {
+      "start": 108.6,
+      "end": 129.9,
+      "energy": 0.15,
+      "low_end": 0.06,
+      "brightness_hz": 2223,
+      "level": "LOW"
+    },
+    {
+      "start": 129.9,
+      "end": 149.4,
+      "energy": 0.31,
+      "low_end": 0.13,
+      "brightness_hz": 2640,
+      "level": "MID"
+    },
+    {
+      "start": 149.4,
+      "end": 168.9,
+      "energy": 0.38,
+      "low_end": 0.2,
+      "brightness_hz": 2249,
+      "level": "HIGH"
+    },
+    {
+      "start": 168.9,
+      "end": 189.2,
+      "energy": 0.38,
+      "low_end": 0.29,
+      "brightness_hz": 1893,
+      "level": "HIGH"
+    },
+    {
+      "start": 189.2,
+      "end": 211.8,
+      "energy": 0.49,
+      "low_end": 0.31,
+      "brightness_hz": 2330,
+      "level": "HIGH"
+    },
+    {
+      "start": 211.8,
+      "end": 233.8,
+      "energy": 0.46,
+      "low_end": 0.22,
+      "brightness_hz": 2426,
+      "level": "HIGH"
+    }
+  ]
+}

@@ -13,6 +13,7 @@ Học cách các DJ Brazilian Zouk (DJ Auler, DJ Raffro, DJ Kakah, iNFinitY Z) l
 7. **Bài Việt đầu tiên: Trống Cơm (quan họ)** — [analysis-results/vietnamese/01-trong-com.md](analysis-results/vietnamese/01-trong-com.md).
 8. **Phát hành và kiếm tiền** — [docs/publishing-and-monetization.md](docs/publishing-and-monetization.md): hai lớp bản quyền, Suno hát lại tránh được gì, lộ trình lên Spotify/YouTube.
 9. **File MIDI nền cho GarageBand** — [docs/midi-guide.md](docs/midi-guide.md), tạo bằng `tools/make_midi.py` (trống zouk 3-3-2, trống cơm, bass, pad ngũ cung; 72–76 BPM).
+10. **Tutorial thuật ngữ sản xuất nhạc** — [docs/producing-glossary.md](docs/producing-glossary.md): tempo, time signature, groove, track, 808, sub, master, LUFS, limiter, vocal chop… (tiếng Việt kèm English term).
 
 ## Kiến thức cốt lõi về Zouk (rút từ phân tích)
 - Nhịp **4/4**, tempo **72–76 BPM** (vùng an toàn trên sàn nhảy; 78–82 chỉ thỉnh thoảng), groove 16th chia **3-3-2**.
