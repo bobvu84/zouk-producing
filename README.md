@@ -10,6 +10,8 @@ Học cách các DJ Brazilian Zouk (DJ Auler, DJ Raffro, DJ Kakah, iNFinitY Z) l
 4. **Blend thành style Bob Vu** — [analysis-results/bob-vu-style/](analysis-results/bob-vu-style/) chứa các công thức kết hợp, kèm bảng log để lặp lại: generate → nghe → ghi lại → chỉnh.
 5. **Remix nhạc Việt** (hướng dài hạn: dân ca, cổ truyền, quan họ, V-pop 8x) — [docs/vietnamese-remix-guide.md](docs/vietnamese-remix-guide.md): nhịp nào hợp zouk, bảng quy đổi tempo, half-time, xử lý nhịp tự do, cách làm trên Rekordbox / VirtualDJ / DAW, bản quyền, template Suno cho bolero / ballad 8x / dân ca / cổ truyền.
 6. **Âm sắc chữ ký Bob Vu** — [docs/bob-vu-signature-sound.md](docs/bob-vu-signature-sound.md): hòa âm theo ngũ cung (hợp âm sus/add9/m7, bass drone), vai trò đàn bầu / sáo trúc / đàn tranh trong bản zouk, mood "Dark" và "Bright".
+7. **Bài Việt đầu tiên: Trống Cơm (quan họ)** — [analysis-results/vietnamese/01-trong-com.md](analysis-results/vietnamese/01-trong-com.md).
+8. **Phát hành và kiếm tiền** — [docs/publishing-and-monetization.md](docs/publishing-and-monetization.md): hai lớp bản quyền, Suno hát lại tránh được gì, lộ trình lên Spotify/YouTube.
 
 ## Kiến thức cốt lõi về Zouk (rút từ phân tích)
 - Nhịp **4/4**, tempo **76–90 BPM**, groove 16th chia **3-3-2**.

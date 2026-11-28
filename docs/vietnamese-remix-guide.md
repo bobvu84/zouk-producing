@@ -24,6 +24,23 @@ DAW phổ biến trên Mac:
 
 Gợi ý lộ trình: bắt đầu với **GarageBand** (0 đồng). Khi thấy giới hạn thì lên **Logic Pro** hoặc **Ableton Live**.
 
+### Miễn phí / open source
+
+| Phần mềm | Giá | Mac | Ghi chú |
+|---|---|---|---|
+| **GarageBand** | Miễn phí | ✅ | Dễ nhất; project mở thẳng được trong Logic Pro khi nâng cấp. Không có sends/bus đầy đủ và automation hạn chế |
+| **Waveform Free** (Tracktion) | Miễn phí | ✅ | DAW đầy đủ, không giới hạn track, chạy plugin VST/AU |
+| **Ardour** | Open source (GPL); bản build sẵn cho Mac thường trả tùy tâm | ✅ | DAW open source mạnh nhất, thiên về thu âm và mix |
+| **LMMS** | Open source | ✅ | Hợp lập trình beat/MIDI, yếu với audio (vocal) |
+| **Reaper** | Dùng thử không giới hạn tính năng, license cá nhân khoảng 60 USD | ✅ | Nhẹ, cực mạnh, rẻ. Rất đáng tiền khi lên level |
+| **BandLab** | Miễn phí, chạy trên web/app | ✅ | Tiện thử nhanh, không chuyên sâu |
+
+Công cụ tách stem miễn phí: **Ultimate Vocal Remover (UVR)** hoặc **demucs**, cả hai đều open source.
+
+**Khuyến nghị cho Bob Vu:**
+- **Ngay bây giờ:** GarageBand + UVR, tổng chi phí 0 đồng.
+- **Khi đã quen:** Logic Pro (mua một lần, mở lại được project GarageBand, có Stem Splitter và Flex Time) hoặc Reaper (rẻ nhất).
+
 ## 3. Nhịp gốc → Zouk
 
 | Nhịp gốc | Độ khó | Cách chuyển |

@@ -30,5 +30,11 @@ The user's goal is to remix Vietnamese folk (dân ca), traditional music, quan h
 - Harmonise around the song's pentatonic scale; signature instruments: đàn tranh, sáo trúc, đàn bầu. The user explicitly loves this idea, so it is the core of the Bob Vu identity: `docs/bob-vu-signature-sound.md` (chord palette per pentatonic, instrument roles, Dark/Bright moods).
 - Explain production terms plainly (DAW, stems, warp, half-time): the user is a DJ, not yet a producer. Recommend GarageBand → Logic Pro / Ableton.
 
+## Vietnamese song files
+- Prompts for Vietnamese source songs go in `analysis-results/vietnamese/NN-<slug>.md` (first one: `01-trong-com.md`).
+- Reference recordings go in `zouk-training-set/vietnamese-sources/` (gitignored). If a song has no recording yet, say its facts come from general knowledge, not measurement.
+- For traditional lyrics: many variants exist. Give only the well-known lines and ask the user to fill in or confirm the rest; never invent lyrics as if traditional.
+- Monetization strategy and the two copyright layers (composition vs master) are in `docs/publishing-and-monetization.md`. Folk/traditional material comes first because it is the cleanest path to Spotify/YouTube.
+
 ## Honesty
 The analysis is signal measurement, not listening. Instruments, vocals and mood are inferences from the numbers, titles and ID3 tags. Say so, and ask the user to confirm by ear when it matters.
