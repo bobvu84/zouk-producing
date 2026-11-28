@@ -1,13 +1,30 @@
-# Remix nhạc Việt sang Zouk — hướng dẫn (v1, 2026-11-28)
+# Remix nhạc Việt sang Zouk — hướng dẫn (v2, 2026-11-28)
 
-Mục tiêu của DJ Bob Vu: remix **dân ca, nhạc cổ truyền, quan họ Bắc Ninh** và **V-pop nổi tiếng thế hệ 8x** để nhảy Brazilian Zouk, thành chữ ký riêng.
+Mục tiêu của DJ Bob Vu: remix **bolero, V-pop ballad thế hệ 8x, dân ca, quan họ Bắc Ninh và nhạc cổ truyền** để nhảy Brazilian Zouk, thành chữ ký riêng.
+Âm sắc chữ ký (ngũ cung + đàn tranh / sáo trúc / đàn bầu): xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md).
 
 ## 1. Zouk cần gì
 - **Nhịp 4/4**, tempo **76–90 BPM**. Cả 14 bài tham khảo đều khớp lưới 4/4; 9/14 bài đặt trên vùng 76–84 BPM.
 - Groove chia 16th theo **3-3-2** ("tum… chi-tum… chi"): lắc lư, không thẳng như nhạc dance.
 - Giai điệu dài, có cảm xúc, hook dễ nhận ra trong 5 giây đầu.
 
-## 2. Nhịp gốc → Zouk
+## 2. Công cụ: DJ software vs DAW vs Suno
+
+| Công cụ | Là gì | Làm được gì cho remix |
+|---|---|---|
+| **DJ software** (Rekordbox, VirtualDJ) | Phát và mix các bài **có sẵn** | Chỉnh tempo nhẹ, tách stem live, chồng loop trống zouk lên bài gốc. **Không** tạo ra file remix mới hoàn chỉnh |
+| **DAW** (Digital Audio Workstation) | "Phòng thu trong máy tính": sắp xếp nhiều track audio/MIDI theo timeline, lập trình trống, chơi nhạc cụ ảo, mix, master, xuất file | Làm **bản remix thật**: đặt vocal tách stem lên lưới 80 BPM, viết trống zouk, bass, đàn tranh… rồi xuất WAV/MP3 |
+| **Suno** | AI tạo bài mới từ prompt (hoặc từ audio upload) | Tạo ý tưởng, beat, bản demo nhanh; chất lượng và độ kiểm soát thấp hơn DAW |
+
+DAW phổ biến trên Mac:
+- **GarageBand**: miễn phí, có sẵn trên Mac. Đủ để tập: kéo stem vào, đặt tempo 80, thêm trống.
+- **Logic Pro**: mua một lần. Là bản nâng cấp của GarageBand, có Flex Time để warp vocal, và tính năng tách stem tích hợp ở bản gần đây.
+- **Ableton Live**: rất phổ biến với DJ/producer electronic, warp audio cực mạnh, workflow gần với tư duy DJ.
+- **FL Studio**: mạnh về lập trình beat.
+
+Gợi ý lộ trình: bắt đầu với **GarageBand** (0 đồng). Khi thấy giới hạn thì lên **Logic Pro** hoặc **Ableton Live**.
+
+## 3. Nhịp gốc → Zouk
 
 | Nhịp gốc | Độ khó | Cách chuyển |
 |---|---|---|
@@ -15,93 +32,113 @@ Mục tiêu của DJ Bob Vu: remix **dân ca, nhạc cổ truyền, quan họ B�
 | **2/4** (dân ca, hành khúc, nhiều bài trữ tình) | Rất dễ | 2 ô 2/4 = 1 ô 4/4, câu nhạc giữ nguyên |
 | **6/8, 12/8** (slow rock, ballad xưa) | Trung bình | Đổi phách chia 3 → chia 4; độ "đung đưa" thay đổi |
 | **3/4** (valse) | Khó | Sắp lại câu: mỗi ô 3/4 kéo dài 1 nốt thành ô 4/4 |
-| **Nhịp tự do** (quan họ, ca trù, chèo, hò, ru…) | Đặc biệt | Xem mục 5 |
+| **Nhịp tự do** (quan họ, ca trù, chèo, hò, ru…) | Đặc biệt | Xem mục 6 |
 
 Tự kiểm tra bằng cách vừa nghe vừa đếm "1-2-3-4" hoặc "1-2-3". Đừng suy ra từ thể loại.
 
-## 3. Tempo gốc → 76–90 BPM
+## 4. Bảng quy đổi tempo → 76–90 BPM
 
 | Tempo gốc | Cách làm | Ví dụ | Chất lượng âm thanh |
 |---|---|---|---|
-| **150–180** | **Half-time** (mục 4) | 160 → cảm giác 80 | Tốt nhất: audio không bị kéo giãn |
+| **150–180** | **Half-time** (mục 5) | 160 → cảm giác 80 | Tốt nhất: audio không bị kéo giãn |
 | **76–95** | Dùng luôn | 84 → 84 | Tốt |
 | **60–75** (ballad, bolero) | Tăng nhẹ 5–20% (bật key lock) | 68 → 78 | Tốt, giọng vẫn tự nhiên |
 | **100–140** | Vùng khó: kéo chậm 20–35%, hoặc half-time rồi tăng tốc | 120 → 90 (-25%), hoặc 120 → 60 → 78 (+30%) | Có méo, giọng nghe "lười" hoặc "nhanh" |
 
-Thay đổi tempo trên ~15–20% là bắt đầu nghe rõ méo (artifact), kể cả khi đã bật key lock.
+Thay đổi tempo trên ~15–20% là bắt đầu nghe rõ méo, kể cả khi đã bật key lock.
 
-## 4. Half-time là gì
+## 5. Half-time là gì — và ai "viết lại trống"
 
-**Half-time không làm bài chậm lại.** Giai điệu và giọng hát giữ nguyên tốc độ; chỉ có **trống được viết lại** sao cho mỗi vòng groove dài gấp đôi. Tai người sẽ cảm nhận nhịp ở một nửa tempo.
+**Half-time không làm bài chậm lại.** Giai điệu và giọng hát giữ nguyên tốc độ; chỉ có **phần trống mới** được đặt vào sao cho mỗi vòng groove dài gấp đôi. Tai người sẽ cảm nhận nhịp ở một nửa tempo.
+
+**Trống không tự viết lại.** Phải có người (hoặc công cụ) thay trống:
+1. **Trong DAW (bạn làm):**
+   - Tách stem, bỏ stem trống gốc, giữ vocal và melody.
+   - Đặt project ở 80 BPM. Bài 160 khớp sẵn, vì 2 ô cũ = 1 ô mới.
+   - Lập trình hoặc kéo một loop trống zouk 80 BPM vào. Groove zouk đó chính là "phần trống viết lại".
+2. **Khi DJ live:**
+   - Deck A chạy bài gốc, tắt stem Drums.
+   - Deck B chạy loop trống zouk 80 BPM, sync với deck A.
+   - Bạn đang "thay trống" theo thời gian thực.
+3. **Với Suno:** upload audio rồi dùng Cover với prompt zouk. Suno tạo lại toàn bộ bài, kể cả trống, nhưng không giữ được nguyên bản gốc.
 
 ```
 Bài gốc 160 BPM (trống 4/4 thường):
 ô nhịp:  |1 . 2 . 3 . 4 .|1 . 2 . 3 . 4 .|
-kick:    |K   K   K   K  |K   K   K   K  |
-snare:   |    S       S  |    S       S  |
+kick:    |K   K   K   K  |K   K   K   K  |   ← trống gốc: BỎ ĐI (tắt stem)
 
-Cùng bài, trống zouk half-time (cảm giác 80 BPM) — 2 ô của 160 = 1 ô của 80:
+Trống zouk mới ở 80 BPM — 2 ô của 160 = 1 ô của 80:
 ô nhịp:  |1 . . . 2 . . . 3 . . . 4 . . .|
-groove:  |zouk 3-3-2 pattern trải dài cả 2 ô cũ |
+groove:  |zouk 3-3-2 pattern trải dài cả 2 ô cũ |   ← trống MỚI do bạn đặt vào
 giọng hát: KHÔNG ĐỔI — vẫn đúng tốc độ gốc
 ```
 
-Vì 160 = 2 × 80, mọi câu hát khớp với lưới 80 BPM: 2 ô nhịp cũ thành 1 ô mới, không cần time-stretch. Đó là lý do bài 150–180 BPM là "mỏ vàng" để làm zouk.
-
 > Đính chính: trong chat trước mình nói Auler làm half-time với "Good Girl". Không chính xác. Bản gốc tech-house khoảng 124–126 BPM, nửa tempo là ~62, nhưng bản Auler là 80.7 BPM. Nghĩa là Auler **sản xuất lại** ở tempo mới, không phải half-time thuần.
 
-## 5. Nhạc cổ truyền và quan họ — lưu ý riêng
-- **Nhịp tự do và luyến láy**: quan họ, hò, ru, ca trù thường không bám nhịp đều. Có hai cách xử lý:
-  1. **Dùng làm "sample"**: đặt câu hát a cappella ở intro và breakdown, nơi không có trống, rồi để groove zouk vào sau. Cách này dễ nhất và giữ được hồn bài.
+## 6. Nhạc cổ truyền và quan họ — nhịp tự do
+- Quan họ, hò, ru, ca trù thường không bám nhịp đều và có nhiều luyến láy. Có hai cách:
+  1. **Dùng làm "sample"**: đặt câu hát a cappella ở intro và breakdown, nơi không có trống, rồi để groove zouk vào sau. Cách này dễ nhất và giữ hồn bài.
   2. **Warp vào lưới** trong DAW (Ableton Warp, Logic Flex Time): căn từng câu theo 80 BPM. Tốn công, nhưng có cả bài trên nhịp.
-- **Thang ngũ cung**: hòa âm zouk phải xây quanh ngũ cung của bài. Đừng ép vòng hợp âm pop có những nốt "lạ tai" với làn điệu.
-- **Nhạc cụ chữ ký Bob Vu**: đàn tranh, sáo trúc, đàn bầu (rất hợp breakdown vì luyến láy giống vocal chop), trống cơm, phách.
-- **Bài 2/4 vui** (nhiều dân ca Bắc Bộ, Nam Bộ): ghép 2 ô thành 1 ô 4/4. Nếu tempo gốc 140–170 thì chạy half-time.
+- Hòa âm và nhạc cụ: xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md).
 
-## 6. V-pop 8x (ballad 90s–2000s)
-- Phần lớn là 4/4 ballad 65–95 BPM, nằm trong vùng dễ, chỉ cần tăng tempo nhẹ hoặc dùng luôn.
-- Bài dance/pop 8x nhanh (~120–130) rơi vào vùng khó. Ưu tiên ballad trước.
-- Hướng hợp: kiểu Raffro (sáng, hoài niệm, intro dài cho DJ) hoặc kiểu Auler (tối, sub nặng) với ballad buồn.
+## 7. Bản quyền — vì sao DJ vẫn up cover lên SoundCloud?
 
-## 7. Làm trên Rekordbox / VirtualDJ (biểu diễn live)
+Thực tế là **phần lớn remix/edit không xin phép trên SoundCloud là vi phạm bản quyền, nhưng được "dung thứ"**, chứ không hợp pháp:
+- **Ít ai đi kiện**: zouk là thị trường ngách, không thu tiền (free download), lại còn quảng bá cho bài gốc. Chủ quyền thường lờ đi.
+- **Nhưng có thể bị gỡ bất cứ lúc nào**: SoundCloud có hệ thống nhận diện nội dung, và chủ quyền có thể gửi yêu cầu gỡ (takedown). Mỗi lần gỡ là một "strike"; nhiều strike thì bị khóa tài khoản.
+- **Ranh giới thật sự là tiền**: đưa lên Spotify/Apple Music, bán, hay biểu diễn có thu phí bản remix thì cần quyền. Ở Việt Nam, quyền tác giả nhạc thường do VCPMC quản lý; quyền bản thu thuộc hãng hoặc ca sĩ.
+- **Dân ca và nhạc cổ truyền**: làn điệu khuyết danh thường tự do sử dụng. Nhưng **bản thu âm** cụ thể (ca sĩ, nghệ nhân, hãng đĩa) vẫn có chủ. An toàn nhất là tự thu hoặc thuê người hát lại.
+- **Suno**: chặn lời bài hát có bản quyền và tên nghệ sĩ. Điều khoản thương mại phụ thuộc gói bạn dùng.
 
-DJ software **không biến một bài 160 thành zouk thật**. Kéo tempo -50% chỉ làm cả bài chậm một nửa, giọng nghe rất méo. Bạn làm được ba việc sau:
+Thực hành an toàn cho Bob Vu:
+- Up miễn phí lên SoundCloud, ghi rõ bài gốc và tác giả, gắn nhãn "unofficial edit / remix", không bán.
+- Bài nào muốn phát hành thương mại thì xin phép, hoặc chọn dân ca và tự thu vocal.
 
-1. **Sửa beatgrid về 80** để sync với bài zouk:
-   - Rekordbox: vào Grid Edit, bấm nút **÷2 / "1/2X"**.
-   - VirtualDJ: mở BPM Editor (chuột phải vào bài), chọn **÷2**.
-   - Bước này chỉ đổi con số BPM và lưới. **Audio không đổi.** Nhờ vậy bài 160 sync được với bài zouk 80 BPM.
-2. **Tách stem live, "zouk hóa" bài**:
-   - Deck A chạy bài Việt, tắt Drums và Bass bằng Stems/Track Separation, chỉ giữ vocal và melody.
-   - Deck B chạy một loop trống/bass zouk 80 BPM, sync với deck A.
-   - VirtualDJ có Stems sẵn. Rekordbox có Track Separation ở bản mới, tùy gói và thiết bị.
-3. **Thay đổi tempo nhỏ** cho bài ballad, ví dụ 68 → 78 (+15%):
-   - Rekordbox: đặt tempo range ±16% hoặc WIDE, bật **Master Tempo**.
-   - VirtualDJ: bật **Key Lock**.
+*(Đây là thông tin chung, không phải tư vấn pháp lý.)*
 
-*Tên menu có thể khác theo phiên bản; kiểm tra trong bản bạn đang dùng.*
+## 8. Template prompt Suno theo dòng nhạc
 
-Muốn **sản xuất bản remix hoàn chỉnh** thì làm trong DAW:
-1. Tách stem bằng UVR, demucs hoặc stems của VirtualDJ.
-2. Đặt project ở 80 BPM, thả stem vocal vào. Bài 160 khớp ngay; bài khác tempo thì warp.
-3. Viết groove zouk, bass và pad lên trên.
+Với lời có bản quyền, Suno sẽ chặn. Bạn có hai lựa chọn: viết lời mới cùng tinh thần, hoặc làm instrumental rồi chồng vocal gốc trong DAW.
 
-## 8. Với Suno
-- Suno chặn lời bài hát có bản quyền. Để giữ giai điệu và lời gốc, dùng **upload audio / Cover** với bản bạn có quyền, hoặc làm trong DAW. Dân ca và nhạc cổ truyền phần lớn là tác phẩm khuyết danh, nhưng **bản thu âm** cụ thể vẫn có thể thuộc bản quyền.
-- Phát hành hoặc thu tiền từ remix V-pop phải xin quyền tác giả (VCPMC).
-- Template Style cho dòng dân ca:
+### Bolero / nhạc vàng
+Gốc thường 4/4, 60–75 BPM, minor, giọng buồn, guitar và organ. Hợp với **hướng Auler**: tối, sub nặng.
 ```
-vietnamese folk zouk, 80 BPM, {minor/pentatonic}, traditional northern vietnamese folk singing, a cappella folk vocal intro, dan tranh zither and bamboo flute, dan bau monochord in the breakdown, deep warm bass, syncopated zouk groove, emotional and nostalgic, brazilian zouk dance
+dark bolero zouk, 78 BPM, A minor, vietnamese bolero reimagined, melancholic expressive vietnamese vocal with vibrato, nylon guitar fills, deep warm sub bass, minimal syncopated zouk groove, soft rimshot, retro organ pad, breakdown where the bass drops out, emotional and nostalgic, loud warm mix, brazilian zouk dance
 ```
-- Template cho V-pop 8x:
+Structure: `[Intro: nylon guitar motif, no bass] [Verse] [Drop: sub bass and groove] [Chorus] [Breakdown: guitar and vocal only] [Drop] [Chorus] [Outro: guitar] [End]`
+
+### V-pop ballad 8x (90s–2000s)
+Gốc thường 4/4, 65–95 BPM, hook mạnh, piano, strings, electric piano. Hợp với **hướng Raffro**: sáng, hoài niệm, intro dài cho DJ.
 ```
-nostalgic vietnamese ballad zouk, 80 BPM, {key}, 2000s vietnamese pop ballad reimagined, emotional vietnamese vocal, warm bass, syncopated zouk groove, retro electric piano and strings, long intro without bass for dj mixing, dynamic mix, brazilian zouk
+nostalgic vietnamese ballad zouk, 80 BPM, {key}, 2000s vietnamese pop ballad reimagined, emotional vietnamese vocal, retro electric piano and soft strings, warm bass, syncopated zouk groove, crisp shakers, long intro without bass for dj mixing, bright open dynamic mix, brazilian zouk
 ```
+Structure: `[Intro: piano hook, no bass] [Verse 1] [Pre-Chorus] [Chorus: groove full] [Verse 2] [Chorus] [Bridge: lighter] [Chorus: final] [Outro] [End]`
+
+### Dân ca Bắc Bộ / quan họ
+Gốc thường nhịp tự do hoặc 2/4, ngũ cung, giọng nữ luyến láy. Hướng **cinematic** kiểu InfinityZ hoặc Auler "Time".
+```
+vietnamese folk zouk, 78 BPM, pentatonic minor, traditional northern vietnamese quan ho folk singing, a cappella folk vocal intro with ornamented melisma, dan tranh zither arpeggios, bamboo flute, vietnamese monochord with expressive pitch bends in the breakdown, deep warm sub bass, sparse syncopated zouk groove, cinematic and nostalgic, spacious mix, brazilian zouk dance
+```
+Structure: `[Intro: a cappella female folk vocal, free rhythm] [Verse: zither enters, groove fades in] [Drop: sub bass, flute melody] [Breakdown: monochord solo, no drums] [Build] [Drop: full groove, vocal returns] [Outro: a cappella echo] [End]`
+
+### Dân ca Nam Bộ / hò, lý
+Gốc nhịp tự do hoặc 2/4, ngũ cung với các nốt nhấn nhá kiểu Nam Bộ, mộc mạc, ấm. Hướng **ấm, tròn** kiểu Auler "This Dance".
+```
+southern vietnamese folk zouk, 80 BPM, pentatonic, rustic warm southern vietnamese folk vocal, bamboo flute call and response, dan tranh tremolo, round warm bass, mellow muffled mix, hypnotic syncopated zouk groove, steady rimshot, intimate and earthy, brazilian zouk
+```
+
+### Nhạc cổ truyền instrumental (DJ tool / interlude)
+```
+instrumental vietnamese traditional zouk, 80 BPM, pentatonic minor, dan bau monochord lead with expressive pitch bends, dan tranh zither ostinato, bamboo flute, traditional wooden clapper percussion layered over syncopated zouk groove, deep sub bass, hypnotic loop, steady energy, dj tool
+```
+
+Suno có thể chưa hiểu tên nhạc cụ Việt. Nên ghi cả tên và mô tả, ví dụ `dan bau monochord with expressive pitch bends`, `dan tranh zither`, `bamboo flute`. Nghe kết quả rồi chỉnh.
 
 ## 9. Checklist chọn bài
-- [ ] Nhịp gốc: 4/4 hoặc 2/4? (3/4 và nhịp tự do thì xem mục 2 và 5)
-- [ ] Tempo gốc thuộc vùng nào trong bảng mục 3?
+- [ ] Nhịp gốc: 4/4 hoặc 2/4? (3/4 và nhịp tự do thì xem mục 3 và 6)
+- [ ] Tempo gốc thuộc vùng nào trong bảng mục 4?
 - [ ] Hook có nhận ra trong 5 giây không?
 - [ ] Giai điệu có đủ dài và cảm xúc cho điệu nhảy uốn lượn không?
+- [ ] Bài theo thang ngũ cung hay hòa âm Tây? (quyết định cách làm hòa âm)
 - [ ] Có bản thu sạch hoặc tách được stem vocal không?
-- [ ] Đã rõ tình trạng bản quyền nếu định phát hành chưa?
+- [ ] Mục đích: SoundCloud miễn phí (rủi ro thấp) hay phát hành thương mại (cần xin quyền)?

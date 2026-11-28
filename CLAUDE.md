@@ -27,7 +27,8 @@ The user's goal is to remix Vietnamese folk (dân ca), traditional music, quan h
 - Zouk = 4/4 at 76–90 BPM with a 3-3-2 16th groove. Ease of conversion: 4/4 > 2/4 > 6/8, 12/8 > 3/4; free-rhythm genres (quan họ, hò, ru, ca trù) → a cappella samples in the intro/breakdown, or warp them to the grid.
 - Tempo: 150–180 → half-time (drums rewritten, vocals untouched); 60–75 → speed up 5–20% with key lock; 100–140 is the hard zone (artifacts beyond ~15–20% stretch).
 - DJ software ÷2 grid only relabels the BPM; it does not convert audio. Real conversion = stems + zouk beat (live) or a DAW production.
-- Harmonise around the song's pentatonic scale; signature instruments: đàn tranh, sáo trúc, đàn bầu.
+- Harmonise around the song's pentatonic scale; signature instruments: đàn tranh, sáo trúc, đàn bầu. The user explicitly loves this idea, so it is the core of the Bob Vu identity: `docs/bob-vu-signature-sound.md` (chord palette per pentatonic, instrument roles, Dark/Bright moods).
+- Explain production terms plainly (DAW, stems, warp, half-time): the user is a DJ, not yet a producer. Recommend GarageBand → Logic Pro / Ableton.
 
 ## Honesty
 The analysis is signal measurement, not listening. Instruments, vocals and mood are inferences from the numbers, titles and ID3 tags. Say so, and ask the user to confirm by ear when it matters.
