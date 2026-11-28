@@ -5,6 +5,7 @@ No dependencies (pure Python). Drag the .mid into GarageBand / Logic / Ableton.
 
     python3 tools/make_midi.py --mood bright --bpm 75 --out midi/trong-com-bright-75bpm.mid
     python3 tools/make_midi.py --mood dark   --bpm 72 --out midi/trong-com-dark-72bpm.mid
+    python3 tools/make_midi.py --mood bright --style heavy --out midi/trong-com-heavy-75bpm.mid
     python3 tools/make_midi.py --mood bright --transpose 2   # move everything up 2 semitones (C -> D)
 
 Tracks:
@@ -64,12 +65,17 @@ ARRANGEMENT = [
 ]
 
 # 16-step patterns (1 = step 1). Velocity per hit.
-KICK_PAT = {1: 112, 9: 100, 15: 64}               # boom ... boom . (soft pickup)
 RIM_PAT = {4: 92, 7: 84, 12: 92, 15: 84}          # 3-3-2 "chi-chi" on each half bar
 SHAKER_PAT = {i: (70 if i % 2 == 1 else 46) for i in range(1, 17)}
 TRONG_COM_PAT = [(1, LOW_CONGA, 100), (6, OPEN_HI_CONGA, 88), (8, MUTE_HI_CONGA, 70),
                  (9, LOW_CONGA, 92), (11, MUTE_HI_CONGA, 70), (14, OPEN_HI_CONGA, 88)]
-BASS_PAT = [(1, 6, 104), (7, 2, 80), (9, 6, 98), (15, 2, 76)]  # (step, length in steps, vel)
+# (step, length in steps, vel)
+BASS_PATTERNS = {
+    "clean": [(1, 6, 104), (7, 2, 80), (9, 6, 98), (15, 2, 76)],   # short plucked bass
+    "heavy": [(1, 8, 124), (9, 6, 118), (15, 2, 96)],               # Auler-style sustained 808 sub
+}
+KICK_VEL = {"clean": {1: 112, 9: 100, 15: 64}, "heavy": {1: 127, 9: 120, 15: 82}}
+BASS_PROGRAM = {"clean": 33, "heavy": 38}  # GM fingered bass / synth bass 1
 
 
 def vlq(n):
@@ -106,12 +112,12 @@ class Track:
         return b"MTrk" + struct.pack(">I", len(body)) + body
 
 
-def build(mood, bpm, transpose):
+def build(mood, bpm, transpose, style="clean"):
     drums, perc, bass, pad, markers = (Track("Zouk Drums"), Track("Trong Com Perc (stand-in)"),
                                        Track("Bass"), Track("Pentatonic Pad"), Track("Markers"))
     markers.meta(0, 0x51, struct.pack(">I", round(60_000_000 / bpm))[1:])
     markers.meta(0, 0x58, bytes([4, 2, 24, 8]))
-    bass.program(0, 0, 33)   # fingered bass
+    bass.program(0, 0, BASS_PROGRAM[style])
     pad.program(0, 1, 89)    # warm pad
     prog = PROGRESSIONS[mood]
     bar_index = 0
@@ -123,7 +129,7 @@ def build(mood, bpm, transpose):
             chord = prog[(bar_index + b) % len(prog)]
             fill = (b % 4 == 3) and "k" in layers and b == n_bars - 1
             if "k" in layers:
-                for step, vel in KICK_PAT.items():
+                for step, vel in KICK_VEL[style].items():
                     drums.note(t0 + (step - 1) * STEP, 9, KICK, vel, STEP)
             if "r" in layers:
                 for step, vel in RIM_PAT.items():
@@ -143,7 +149,7 @@ def build(mood, bpm, transpose):
                     perc.note(t0 + (step - 1) * STEP, 9, pitch, vel, STEP)
             if "b" in layers:
                 root = ROOT[chord] + transpose
-                for step, length, vel in BASS_PAT:
+                for step, length, vel in BASS_PATTERNS[style]:
                     bass.note(t0 + (step - 1) * STEP, 0, root, vel, length * STEP - 10)
             if "p" in layers:
                 for pitch in CHORDS[chord]:
@@ -161,6 +167,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--mood", choices=sorted(PROGRESSIONS), default="bright")
     ap.add_argument("--bpm", type=float, default=None, help="default: 75 bright / 72 dark")
+    ap.add_argument("--style", choices=sorted(BASS_PATTERNS), default="clean",
+                    help="clean = short bass; heavy = Auler-style sustained 808 sub + harder kick")
     ap.add_argument("--transpose", type=int, default=0, help="semitones, to match the vocal key")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
@@ -173,9 +181,9 @@ def main():
         print(f"note: {bpm} BPM is below the 72-76 safe zone")
     out = Path(a.out or f"midi/zouk-{a.mood}-{bpm:g}bpm.mid")
     out.parent.mkdir(parents=True, exist_ok=True)
-    data, bars = build(a.mood, bpm, a.transpose)
+    data, bars = build(a.mood, bpm, a.transpose, a.style)
     out.write_bytes(data)
-    print(f"wrote {out}  ({bars} bars, {bars * 4 * 60 / bpm / 60:.1f} min at {bpm:g} BPM, mood={a.mood}, transpose={a.transpose})")
+    print(f"wrote {out}  ({bars} bars, {bars * 4 * 60 / bpm / 60:.1f} min at {bpm:g} BPM, mood={a.mood}, style={a.style}, transpose={a.transpose})")
 
 
 if __name__ == "__main__":

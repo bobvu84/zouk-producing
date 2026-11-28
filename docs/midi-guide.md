@@ -10,6 +10,38 @@ File MIDI không phải âm thanh. Nó là **bản nhạc điện tử**: nốt 
 
 Tất cả hợp âm nằm trong ngũ cung **C – D – E – G – A** (xem [bob-vu-signature-sound.md](bob-vu-signature-sound.md)).
 
+| `midi/trong-com-heavy-75bpm.mid` | Bright + **heavy** (sub 808 ngân dài, kick mạnh, chất Auler) | 75 | 4:16 |
+| `midi/trong-com-dark-heavy-72bpm.mid` | Dark + **heavy** | 72 | 4:27 |
+
+## Vì sao nghe "không mạnh như Auler"?
+MIDI chỉ là **nốt**. Độ "mạnh" đến từ **tiếng nhạc cụ + mix + master**. Số đo các bài Auler:
+- **Sub bass**: 40–60% năng lượng dưới 60 Hz. Cần tiếng **808 / sub bass synth ngân dài**, không phải bass ngón.
+- **Kick**: kick điện tử sâu (kiểu 808), không phải trống acoustic.
+- **Độ to**: master -8 đến -12 LUFS (nén + limiter).
+
+### Làm cho nó "đập" hơn trong GarageBand
+1. **Dùng file `heavy`**: bass ngân dài, kick đánh mạnh hơn.
+2. **Track Bass**: mở Library (phím `Y`), gõ **"808"** hoặc **"Sub"** vào ô tìm kiếm, chọn một tiếng sub bass synth.
+3. **Track Drums**: chọn một **Electronic Drum Kit** có kick 808 (gõ "808" vào ô tìm kiếm).
+4. **Giảm tiếng chói**: kéo nhỏ volume track shaker/trống cơm. Auler gần như không có dải cao (presence chỉ 1–2%).
+5. **Master**: mở Master Track (menu Track → Show Master Track, tên menu có thể khác theo phiên bản), chọn một preset master có nén/limiter, kéo cho to lên. Không để đèn đỏ (clip).
+6. **Kiểm tra bằng số liệu**:
+   - Xuất bài: Share → Export Song to Disk → WAV.
+   - Lưu vào `my-tracks/` (WAV không bị commit).
+   - Chạy `python tools/analyze.py my-tracks analysis-results/my-features`.
+   - So % sub và LUFS với bài Auler trong [00-style-dna.md](../analysis-results/00-style-dna.md). Claude có thể đọc kết quả và chỉ chỗ cần chỉnh.
+
+## File MIDI này dùng để làm gì?
+1. **Học và tập**: nghe groove 3-3-2, cấu trúc Intro → Drop → Breakdown; chỉnh nốt và nghe sự khác biệt.
+2. **Làm "hạt giống" cho Suno**:
+   - Xuất ra WAV, rồi upload vào Suno (Upload Audio → Cover hoặc Extend).
+   - Dùng prompt Trống Cơm trong [01-trong-com.md](../analysis-results/vietnamese/01-trong-com.md).
+   - Suno sẽ dựng bài trên groove và cấu trúc của **bạn**, thay vì tự nghĩ ra.
+   - Đây cũng là phần sáng tạo của người, giúp quyền tác giả vững hơn ([publishing-and-monetization.md](publishing-and-monetization.md)).
+3. **Làm nền cho bản sản xuất trong DAW**:
+   - Lấy stem vocal từ bài Suno đã tạo (Suno có tách stem ở gói trả phí, hoặc dùng UVR).
+   - Kéo stem vào project GarageBand này, rồi thêm đàn bầu, sáo, mix và master.
+
 ## 4 track trong file
 | Track | Nội dung | Trong GarageBand chọn nhạc cụ |
 |---|---|---|

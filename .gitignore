@@ -10,3 +10,6 @@ zouk-training-set/**/*.aiff
 .venv/
 __pycache__/
 .DS_Store
+
+# your own exports (audio stays local)
+my-tracks/
