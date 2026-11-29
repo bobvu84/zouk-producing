@@ -31,11 +31,13 @@ MIDI chỉ là **nốt**. Độ "mạnh" đến từ **tiếng nhạc cụ + mix
    - Mở **Library** (phím `Y`, hoặc icon tủ sách góc trên bên trái).
    - Gõ **"808"** hoặc **"Sub"** vào ô tìm kiếm ở đầu Library. Nếu không ra kết quả, vào **Synthesizer → Bass** và thử các tiếng có chữ Sub / Deep / 808. Tên preset khác nhau tùy phiên bản GarageBand.
    - Bấm một preset rồi Play để nghe thử ngay. Đổi nhạc cụ không làm thay đổi nốt.
-   - ⚠ **Kiểm tra quãng tám (octave)**: nếu tên vùng (region) hiện "**Bass (+12 semitones)**" thì GarageBand đang chơi cao lên 1 quãng tám, nên mất sub. Chọn vùng, mở **Region inspector** (phím `B`) và đặt **Transpose** về **0**. Nếu vẫn mỏng thì đặt **-12**.
+   - ⚠ **Kiểm tra quãng tám (octave)**: nếu tên vùng (region) hiện "**Bass (+12 semitones)**" thì GarageBand đang chơi cao lên 1 quãng tám, nên mất sub. Bấm đúp vào vùng đó (hoặc chọn vùng rồi nhấn phím `E`) để mở **Editor / Piano Roll** ở dưới. Ở cột trái của Editor, chọn tab **Region** và đặt **Transpose** về **0**. Nếu vẫn mỏng thì đặt **-12**. (Phím `B` mở **Smart Controls** tức các núm Mix/Effects, không phải Transpose.)
+   - ⚠ Lỗi hay gặp: khi đang chọn track Bass mà bấm vào một bộ trống (ví dụ Boutique 808), track Bass sẽ biến thành **trống**. Luôn nhìn tên track ở cột trái **trước khi** chọn tiếng trong Library.
 3. **Track Drums**: GarageBand mặc định chọn bộ trống acoustic "SoCal". Đổi sang một **Electronic Drum Kit** có kick 808: gõ "808" vào ô tìm kiếm, ví dụ "Boutique 808" nếu phiên bản của bạn có. Track Trong Com Perc vẫn để bộ acoustic hoặc percussion có conga.
-4. **Giảm tiếng chói**: kéo nhỏ volume track shaker/trống cơm. Auler gần như không có dải cao (presence chỉ 1–2%).
-5. **Master**: mở Master Track (menu Track → Show Master Track, tên menu có thể khác theo phiên bản), chọn một preset master có nén/limiter, kéo cho to lên. Không để đèn đỏ (clip).
-6. **Kiểm tra bằng số liệu**:
+4. **Track Trong Com Perc**: chọn track này, rồi trong Library bấm **Percussion → Latin** (bộ gõ Latin có conga). Nếu nghe im lặng hoặc sai tiếng thì quay về **SoCal**: bộ trống SoCal cũng chơi được nốt conga.
+5. **Giảm tiếng chói**: kéo nhỏ volume track shaker/trống cơm. Auler gần như không có dải cao (presence chỉ 1–2%).
+6. **Master**: mở Master Track (menu Track → Show Master Track, tên menu có thể khác theo phiên bản), chọn một preset master có nén/limiter, kéo cho to lên. Không để đèn đỏ (clip).
+7. **Kiểm tra bằng số liệu**:
    - Xuất bài: Share → Export Song to Disk → WAV.
    - Lưu vào `my-tracks/` (WAV không bị commit).
    - Chạy `python tools/analyze.py my-tracks analysis-results/my-features`.
