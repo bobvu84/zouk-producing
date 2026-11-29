@@ -45,7 +45,22 @@ hợp âm, lời     intro, drop…      bass nào…           bầu thật… 
 - **Độ mạnh nhẹ (Velocity)**: có nốt nhấn, có nốt nhẹ.
 - **Độ lệch nhỏ về thời gian (Swing / Timing)**: không quá thẳng như máy.
 
-Groove zouk: chia **3-3-2** trên lưới 16 ô ("tum… chi-tum… chi"), lắc lư chứ không thẳng như nhạc dance. Hai bài cùng tempo 74 BPM có thể có groove khác hẳn nhau.
+Groove zouk: chia **3-3-2** trên lưới 16 ô, lắc lư chứ không thẳng như nhạc dance. Hai bài cùng tempo 74 BPM có thể có groove khác hẳn nhau.
+
+### "3-3-2" là gì? Chính là "bum… chick-chick" của zouk
+Chia mỗi **phách (beat)** thành 4 ô nhỏ, gọi là **nốt móc kép (16th note)**. Hai phách có 8 ô. Zouk đánh 3 tiếng trong 8 ô đó:
+
+```
+Ô (16th):   1   2   3   4   5   6   7   8
+Đếm:        1   e   &   a   2   e   &   a
+Tiếng:     BUM  .   .  CHICK .   .  CHICK .
+           |--- 3 ---|--- 3 ---|-- 2 --|
+```
+- Các số **3, 3, 2** là **khoảng cách** giữa các tiếng, tính bằng số ô. "Bum" đến "chick" đầu là 3 ô, "chick" đầu đến "chick" sau là 3 ô, "chick" sau đến "bum" kế tiếp là 2 ô. Cộng lại 3 + 3 + 2 = 8 ô = 2 phách.
+- Mỗi ô nhịp 4/4 có 16 ô nên lặp **2 lần**: bum…chick-chick, bum…chick-chick.
+- Vì chia không đều (3-3-2 thay vì 2-2-2-2) nên tiếng "chick" rơi **lệch khỏi phách**. Chính sự lệch này tạo cảm giác lắc lư, kéo dài, rất "zouk". Nhạc house thì kick đều 4 tiếng mỗi ô (2-2-2-2 tính theo 8th), nghe thẳng.
+- Nhịp này còn có tên **tresillo**, là gốc chung của nhiều nhịp Latin, Caribbean và Phi châu (kizomba, reggaeton, dancehall…).
+- Trong file MIDI: **kick** đánh ô 1 và 9 ("bum"), **rim** đánh ô 4, 7, 12, 15 ("chick-chick").
 
 ---
 
